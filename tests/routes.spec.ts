@@ -2,7 +2,6 @@ import { expect, test } from '@playwright/test';
 
 const projects = [
   { slug: 'journey-lms', title: 'Journey LMS' },
-  { slug: 'bcl-fish', title: 'BCL Fish' },
   { slug: 'shay-saung', title: 'Shay Saung' },
   { slug: 'rag-sourcebook', title: 'RAG Sourcebook' },
   { slug: 'bookmark-graveyard', title: 'Bookmark Graveyard Bot' },

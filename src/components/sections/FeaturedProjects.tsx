@@ -73,7 +73,7 @@ export default function FeaturedProjects() {
             </RetroCard>
           )}
 
-          <div className="grid gap-6 md:grid-cols-3">
+          <div className="grid gap-6 md:grid-cols-2">
             {secondaryProjects.map((project) => (
               <RetroCard
                 key={project.slug}

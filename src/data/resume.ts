@@ -83,11 +83,6 @@ export const resume = {
         'QR ordering and restaurant management platform covering menus, tables, bills, branches, inventory, reports, and staff roles.',
       link: 'https://www.shay-saung.com/',
     },
-    {
-      name: 'BCL Fish',
-      description:
-        'Hybrid social media and e-commerce platform. Next.js frontend with NestJS backend and React Native mobile support.',
-    },
   ] satisfies ResumeProject[],
   skills: [
     {

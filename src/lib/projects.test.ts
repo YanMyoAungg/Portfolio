@@ -12,7 +12,6 @@ describe('projects', () => {
 
     expect(projects.map((project) => project.slug)).toEqual([
       'journey-lms',
-      'bcl-fish',
       'shay-saung',
       'rag-sourcebook',
       'bookmark-graveyard',
@@ -23,7 +22,7 @@ describe('projects', () => {
     const projects = getFeaturedProjects();
 
     expect(projects.every((project) => project.featured)).toBe(true);
-    expect(projects).toHaveLength(4);
+    expect(projects).toHaveLength(3);
   });
 
   it('returns a project by slug', () => {
@@ -41,11 +40,11 @@ describe('projects', () => {
   it('returns adjacent projects', () => {
     const middle = getAdjacentProjects('shay-saung');
 
-    expect(middle.previous?.slug).toBe('bcl-fish');
+    expect(middle.previous?.slug).toBe('journey-lms');
     expect(middle.next?.slug).toBe('rag-sourcebook');
 
     const first = getAdjacentProjects('journey-lms');
     expect(first.previous).toBeNull();
-    expect(first.next?.slug).toBe('bcl-fish');
+    expect(first.next?.slug).toBe('shay-saung');
   });
 });

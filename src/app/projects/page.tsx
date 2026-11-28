@@ -29,8 +29,8 @@ export default function ProjectsPage() {
       </div>
 
       <p className="mt-10 border-t-2 border-ink pt-6 font-body text-sm leading-relaxed text-ink-light">
-        Some client work is presented at a high level. Screenshots, live links,
-        and architecture details are omitted where the work is private.
+        This archive includes only work I have permission to share. Some
+        freelance and professional projects are intentionally omitted.
       </p>
     </section>
   );
