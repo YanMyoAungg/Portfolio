@@ -7,9 +7,9 @@ import RetroButton from '@/components/ui/RetroButton';
 
 const navLinks = [
   { label: 'Home', href: '/' },
+  { label: 'About', href: '/about' },
   { label: 'Projects', href: '/projects' },
   { label: 'Blog', href: '/blog' },
-  { label: 'About', href: '/about' },
   { label: 'Resume', href: '/resume' },
 ];
 

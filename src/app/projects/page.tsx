@@ -22,7 +22,7 @@ export default function ProjectsPage() {
         meta={`${projects.length} projects`}
       />
 
-      <div className="mb-8 border-2 border-ink bg-white p-4 shadow-brutal-sm">
+      <div className="mb-8 border-2 border-ink bg-retro-blue/20 p-4 shadow-brutal-sm">
         <p className="font-body text-sm leading-relaxed text-ink-light">
           This archive includes only the work I can share publicly. More
           experiments and side quests are on{' '}
