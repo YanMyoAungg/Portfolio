@@ -2,11 +2,11 @@ import { useState } from 'react';
 import RetroButton from '../ui/RetroButton';
 
 const navLinks = [
-  { label: 'Home', href: '#hero' },
-  { label: 'About', href: '#about' },
-  { label: 'Experience', href: '#experience' },
-  { label: 'Projects', href: '#projects' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'Home', href: '/#hero' },
+  { label: 'About', href: '/#about' },
+  { label: 'Experience', href: '/#experience' },
+  { label: 'Projects', href: '/#projects' },
+  { label: 'Contact', href: '/#contact' },
 ];
 
 export default function Header() {
@@ -18,7 +18,7 @@ export default function Header() {
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <a
-            href="#hero"
+            href="/#hero"
             className="font-display text-sm sm:text-base leading-tight text-ink hover:text-coral transition-colors"
           >
             YAN MYO AUNG
@@ -39,7 +39,7 @@ export default function Header() {
 
           {/* Desktop CTA */}
           <div className="hidden md:block">
-            <RetroButton variant="primary" size="sm" href="#contact">
+            <RetroButton variant="primary" size="sm" href="/#contact">
               CONTACT ME
             </RetroButton>
           </div>
@@ -75,7 +75,7 @@ export default function Header() {
             <RetroButton
               variant="primary"
               size="sm"
-              href="#contact"
+              href="/#contact"
               className="mt-2 w-full"
             >
               CONTACT ME
