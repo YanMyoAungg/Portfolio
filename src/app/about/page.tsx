@@ -17,8 +17,24 @@ export default function AboutPage() {
       <PageHeader
         label="About"
         title="Who I am"
-        intro="A full-stack developer who likes clear architecture, typed boundaries, and interfaces that make complex workflows feel simple."
+        intro="I’m a self-taught software developer driven by curiosity and the satisfaction of solving difficult problems."
       />
+
+      <div className="mb-8 max-w-3xl space-y-3 font-body text-base leading-relaxed text-ink-light">
+        <h2 className="font-display text-2xl text-ink">Why I build</h2>
+        <p>
+          I love exploring unfamiliar technologies, diving into things I
+          don&rsquo;t fully understand, and figuring out how to make them work.
+          Whether it&rsquo;s building software, tackling a complex engineering
+          challenge, or experimenting with AI, I&rsquo;m always looking for
+          something new to learn and something challenging to solve.
+        </p>
+        <p>
+          For me, the best part isn&rsquo;t just getting things done. It&rsquo;s
+          getting stuck, figuring it out, and discovering what I&rsquo;m capable
+          of along the way.
+        </p>
+      </div>
 
       <div className="grid items-start gap-8 md:grid-cols-[1.6fr_1fr]">
         <div className="space-y-8">

@@ -11,12 +11,21 @@ export default function AboutPreview() {
 
           <div className="grid items-start gap-6 md:grid-cols-[1.6fr_1fr]">
             <RetroCard accent="white" hover={false}>
-              <p className="font-body text-base leading-relaxed text-ink-light md:text-lg">
-                I started as a junior developer at Host Myanmar, working on HR
-                and delivery systems with PHP and Laravel. Since then I&rsquo;ve
-                worked across the stack, shipping full-stack products and
-                learning how the pieces fit together.
-              </p>
+              <div className="space-y-3 font-body text-base leading-relaxed text-ink-light md:text-lg">
+                <p>
+                  I love exploring unfamiliar technologies, diving into things I
+                  don&rsquo;t fully understand, and figuring out how to make them
+                  work. Whether it&rsquo;s building software, tackling a complex
+                  engineering challenge, or experimenting with AI, I&rsquo;m
+                  always looking for something new to learn and something
+                  challenging to solve.
+                </p>
+                <p>
+                  For me, the best part isn&rsquo;t just getting things done.
+                  It&rsquo;s getting stuck, figuring it out, and discovering what
+                  I&rsquo;m capable of along the way.
+                </p>
+              </div>
             </RetroCard>
 
             <div className="space-y-4">
