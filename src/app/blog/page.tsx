@@ -19,7 +19,7 @@ export default function BlogPage() {
       <PageHeader
         label="Writing"
         title="Blog"
-        intro="Notes on architecture, multi-tenancy, RAG, and the decisions behind the products I build."
+        intro="Loose notes from the things I build, break, and learn along the way."
         meta={`${posts.length} published posts`}
       />
 
