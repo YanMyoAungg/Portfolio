@@ -20,20 +20,28 @@ const sizeMap: Record<string, string> = {
   md: 'px-3 py-1 text-sm',
 };
 
-export default function TechBadge({ name, color, size = 'md', icon }: TechBadgeProps) {
+export default function TechBadge({
+  name,
+  color,
+  size = 'md',
+  icon,
+}: TechBadgeProps) {
   return (
     <span
       className={`
         inline-flex items-center gap-1.5 font-bold font-body
         border-2 shadow-brutal-sm
         transition-transform duration-100 ease-out
-        hover:-translate-y-0.5 hover:shadow-brutal
-        active:translate-y-0.5 active:shadow-none
+        hover:-translate-y-0.5
         ${colorMap[color]}
         ${sizeMap[size]}
       `.trim()}
     >
-      {icon && <span className="flex-shrink-0">{icon}</span>}
+      {icon && (
+        <span className="flex-shrink-0" aria-hidden="true">
+          {icon}
+        </span>
+      )}
       {name}
     </span>
   );

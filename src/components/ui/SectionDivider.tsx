@@ -3,7 +3,10 @@ type SectionDividerProps = {
   className?: string;
 };
 
-export default function SectionDivider({ variant = 'thick', className = '' }: SectionDividerProps) {
+export default function SectionDivider({
+  variant = 'thick',
+  className = '',
+}: SectionDividerProps) {
   const variants: Record<string, string> = {
     thin: 'border-t-2 border-ink',
     thick: 'border-t-3 border-ink',

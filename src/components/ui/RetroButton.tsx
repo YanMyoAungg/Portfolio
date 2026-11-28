@@ -1,21 +1,27 @@
-import type { ButtonHTMLAttributes, AnchorHTMLAttributes } from 'react';
+import Link from 'next/link';
+import type {
+  AnchorHTMLAttributes,
+  ButtonHTMLAttributes,
+  ReactNode,
+} from 'react';
 
 type RetroButtonBase = {
   variant?: 'primary' | 'secondary' | 'outline';
   size?: 'sm' | 'md' | 'lg';
-  href?: string;
+  className?: string;
+  children: ReactNode;
 };
 
 type RetroButtonAsButton = RetroButtonBase &
   ButtonHTMLAttributes<HTMLButtonElement> & { href?: undefined };
 
 type RetroButtonAsLink = RetroButtonBase &
-  AnchorHTMLAttributes<HTMLAnchorElement> & { href: string };
+  Omit<AnchorHTMLAttributes<HTMLAnchorElement>, 'href'> & { href: string };
 
 type RetroButtonProps = RetroButtonAsButton | RetroButtonAsLink;
 
 const variantClasses: Record<string, string> = {
-  primary: 'bg-coral text-white border-ink hover:bg-coral-light',
+  primary: 'bg-coral-dark text-white border-ink hover:bg-coral',
   secondary: 'bg-retro-yellow text-ink border-ink hover:bg-retro-yellow-light',
   outline: 'bg-white text-ink border-ink hover:bg-cream-dark',
 };
@@ -27,13 +33,18 @@ const sizeClasses: Record<string, string> = {
 };
 
 export default function RetroButton(props: RetroButtonProps) {
-  const { variant = 'primary', size = 'md', className = '', ...rest } = props;
+  const {
+    variant = 'primary',
+    size = 'md',
+    className = '',
+    children,
+    ...rest
+  } = props;
 
   const classes = `
     inline-flex items-center justify-center gap-2 font-bold font-body
-    border-2 cursor-pointer
-    shadow-brutal
-    transition-all duration-150 ease-out
+    border-2 cursor-pointer shadow-brutal
+    transition-[transform,box-shadow,background-color,color] duration-150 ease-out
     hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-brutal-sm
     active:translate-x-1 active:translate-y-1 active:shadow-none
     ${variantClasses[variant]}
@@ -41,11 +52,30 @@ export default function RetroButton(props: RetroButtonProps) {
     ${className}
   `.trim();
 
-  if (props.href) {
-    const { href, ...anchorRest } = rest as AnchorHTMLAttributes<HTMLAnchorElement> & { href: string };
-    return <a href={href} className={classes} {...anchorRest} />;
+  if ('href' in props && props.href) {
+    const { href, ...anchorRest } = rest as Omit<
+      AnchorHTMLAttributes<HTMLAnchorElement>,
+      'href'
+    > & { href: string };
+
+    if (href.startsWith('/')) {
+      return (
+        <Link href={href} className={classes} {...anchorRest}>
+          {children}
+        </Link>
+      );
+    }
+
+    return (
+      <a href={href} className={classes} {...anchorRest}>
+        {children}
+      </a>
+    );
   }
 
-  const { ...buttonRest } = rest as ButtonHTMLAttributes<HTMLButtonElement>;
-  return <button className={classes} {...buttonRest} />;
+  return (
+    <button className={classes} {...(rest as ButtonHTMLAttributes<HTMLButtonElement>)}>
+      {children}
+    </button>
+  );
 }

@@ -1,32 +1,53 @@
-# React + TypeScript + Vite
+# Yan Myo Aung — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A multi-page portfolio built with Next.js App Router, TypeScript, Tailwind CSS 3, and MDX.
 
-Currently, two official plugins are available:
+## Pages
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- `/` — home, selected work, experience, stack, contact
+- `/projects` — project archive
+- `/projects/[slug]` — individual project pages
+- `/blog` — writing index
+- `/blog/[slug]` — MDX posts
+- `/about` — profile and approach
+- `/resume` — HTML resume with a generated PDF
 
-## React Compiler
+## Development
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Open `http://localhost:3000`.
+
+## Content
+
+- Projects: `src/content/projects/*.mdx`
+- Blog posts: `src/content/blog/*.mdx`
+- Experience: `src/data/experience.ts`
+- Resume: `src/data/resume.ts`
+
+Frontmatter is validated at build time. Draft blog posts are excluded from production lists, sitemap, and RSS.
+
+## Checks
+
+```bash
+npm run build
+npm run lint
+npm run typecheck
+npm test
+npm run test:e2e
+```
+
+Regenerate the resume PDF after changing `src/data/resume.ts`:
+
+```bash
+npm run generate:resume
+```
+
+The script expects the dev server at `http://127.0.0.1:3000`.
+
+## Deployment
+
+Deploy on Vercel. Set `NEXT_PUBLIC_SITE_URL` to the production URL when using a custom domain.

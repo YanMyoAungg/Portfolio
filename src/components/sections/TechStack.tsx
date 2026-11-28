@@ -1,21 +1,25 @@
-import SectionHeading from '../ui/SectionHeading';
-import TechBadge from '../ui/TechBadge';
-import { techCategories } from '../../data/techStack';
+import SectionHeading from '@/components/ui/SectionHeading';
+import TechBadge from '@/components/ui/TechBadge';
+import { techCategories } from '@/data/techStack';
 
 export default function TechStack() {
   return (
     <section className="border-t-3 border-ink">
-      <div className="section-container py-16 md:py-24 border-x-2 border-ink">
+      <div className="section-container border-x-2 border-ink py-16 md:py-24">
         <div className="reveal">
-          <SectionHeading label="Tech Stack" title="Technologies I work with" accent="blue" />
+          <SectionHeading
+            label="Tech Stack"
+            title="Technologies I work with"
+            accent="blue"
+          />
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {techCategories.map((category) => (
               <div
                 key={category.label}
                 className="border-2 border-ink bg-white p-4 shadow-brutal-sm"
               >
-                <h3 className="font-display text-xs text-ink mb-3 pb-2 border-b-2 border-ink">
+                <h3 className="mb-3 border-b-2 border-ink pb-2 font-display text-xs text-ink">
                   {category.label}
                 </h3>
                 <div className="flex flex-wrap gap-1.5">

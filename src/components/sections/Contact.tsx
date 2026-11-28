@@ -1,64 +1,87 @@
-import RetroButton from "../ui/RetroButton";
-import { GitHubIcon, LinkedInIcon, EmailIcon } from "../ui/Icons";
-import { socialLinks, email } from "../../data/social";
+import RetroButton from '@/components/ui/RetroButton';
+import { EmailIcon, GitHubIcon, LinkedInIcon } from '@/components/ui/Icons';
+import { socialLinks } from '@/lib/site';
+
+function SocialIcon({ label }: { label: string }) {
+  switch (label) {
+    case 'GitHub':
+      return <GitHubIcon size={22} />;
+    case 'LinkedIn':
+      return <LinkedInIcon size={22} />;
+    case 'Email':
+      return <EmailIcon size={22} />;
+    default:
+      return null;
+  }
+}
 
 export default function Contact() {
   return (
     <section id="contact" className="border-t-3 border-ink">
-      <div className="section-container py-16 md:py-24 border-x-2 border-ink">
-        <div className="reveal text-center max-w-2xl mx-auto">
-          <span className="inline-block font-body font-bold text-xs uppercase tracking-widest text-ink-light mb-3 border-b-2 border-coral pb-1">
+      <div className="section-container border-x-2 border-ink py-16 md:py-24">
+        <div className="reveal mx-auto max-w-2xl text-center">
+          <span className="mb-3 inline-block border-b-2 border-coral-dark pb-1 font-body text-xs font-bold uppercase tracking-widest text-ink-light">
             Get in touch
           </span>
 
-          <h2 className="font-display text-3xl sm:text-4xl md:text-5xl leading-tight mb-3 text-balance">
-            HAVE A PROJECT{" "}
-            <span className="bg-retro-yellow px-2 border-2 border-ink inline-block">
+          <h2 className="mb-3 font-display text-3xl leading-tight text-balance sm:text-4xl md:text-5xl">
+            HAVE A PROJECT{' '}
+            <span className="inline-block border-2 border-ink bg-retro-yellow px-2">
               IN MIND?
             </span>
           </h2>
 
-          <p className="font-display text-xl sm:text-2xl text-ink mb-4">
+          <p className="mb-4 font-display text-xl text-ink sm:text-2xl">
             LET&rsquo;S TALK.
           </p>
 
-          <p className="font-body text-base text-ink-light mb-8 text-balance">
-            Available for interesting projects, collaborations, and relevant
-            opportunities.
+          <p className="mb-8 font-body text-base leading-relaxed text-ink-light text-balance">
+            Open to full-time full-stack roles and select freelance projects.
+            Based in Yangon, Myanmar (UTC+6:30), remote-friendly.
           </p>
 
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-3 mb-12">
-            <RetroButton variant="primary" size="lg" href={`mailto:${email}`}>
-              Email Me →
+          <div className="mb-12 flex flex-col items-center justify-center gap-3 sm:flex-row">
+            <RetroButton
+              variant="primary"
+              size="lg"
+              href="mailto:yanmyoaung.dev@gmail.com"
+            >
+              Email me →
+            </RetroButton>
+            <RetroButton variant="secondary" size="lg" href="/resume.pdf">
+              Download resume
             </RetroButton>
           </div>
 
-          {/* Contact cards */}
           <div className="flex items-center justify-center gap-3">
-            {socialLinks.map((link, i) => (
+            {socialLinks.map((link, index) => (
               <a
                 key={link.label}
-                href={link.url}
-                target="_blank"
-                rel="noopener noreferrer"
+                href={link.href}
+                target={link.href.startsWith('mailto:') ? undefined : '_blank'}
+                rel={
+                  link.href.startsWith('mailto:')
+                    ? undefined
+                    : 'noopener noreferrer'
+                }
                 className={`
-                  flex items-center justify-center w-14 h-14
+                  flex h-14 w-14 items-center justify-center
                   border-2 border-ink shadow-brutal-sm
+                  transition-[transform,box-shadow] duration-150 ease-out
                   hover:-translate-y-0.5 hover:shadow-brutal
                   active:translate-y-0.5 active:shadow-none
-                  transition-all duration-150 ease-out
-                  ${i === 0 ? "bg-retro-blue/25" : i === 1 ? "bg-retro-pink/25" : "bg-retro-yellow/30"}
+                  ${
+                    index === 0
+                      ? 'bg-retro-blue/25'
+                      : index === 1
+                        ? 'bg-retro-pink/25'
+                        : 'bg-retro-yellow/30'
+                  }
                 `.trim()}
-                aria-label={link.icon === "email" ? "Email" : link.label}
+                aria-label={link.label}
               >
                 <span className="text-ink">
-                  {link.icon === "github" ? (
-                    <GitHubIcon size={22} />
-                  ) : link.icon === "linkedin" ? (
-                    <LinkedInIcon size={22} />
-                  ) : (
-                    <EmailIcon size={22} />
-                  )}
+                  <SocialIcon label={link.label} />
                 </span>
               </a>
             ))}

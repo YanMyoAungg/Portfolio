@@ -1,9 +1,15 @@
 node_modules
+.next
+out
 dist
 *.local
+*.tsbuildinfo
 .DS_Store
 .playwright-mcp
 .claude
-plan.md
 .vercel
 .env*
+.superpowers
+docs/
+playwright-report
+test-results

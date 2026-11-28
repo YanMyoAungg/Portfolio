@@ -1,0 +1,30 @@
+---
+title: Bookmark Graveyard Under the Hood
+description: A Telegram bot built as a NestJS app, with TypeORM, scheduled reminders, link metadata, and a free-tier keep-alive.
+date: "2026-11-15"
+tags:
+  - NestJS
+  - Telegram
+  - PostgreSQL
+draft: false
+---
+
+## The problem
+
+Saving a link is easy. Reading it later is the hard part. Bookmark Graveyard is a Telegram bot that stores links, tags them by domain, and sends a reminder at a time the user chooses.
+
+## The shape of the app
+
+The bot is a NestJS application. Telegraf handles commands and button actions, while the rest of the app is split into bookmarks, reminders, settings, health, and supporting services. PostgreSQL stores users, links, tags, reading patterns, and reminder settings through TypeORM.
+
+## Reminders
+
+A scheduled job runs every minute and checks which users have reminders due. Each user can choose a schedule, a time, and a limit. The job sends the links and marks the reminder as handled.
+
+## The free-tier detail
+
+The app runs on a free hosting tier that spins down when idle. A small self-ping job every fourteen minutes keeps the instance warm. It is not elegant, but it is honest about the environment the bot runs in.
+
+## What I would change
+
+The next step would be to move link metadata scraping into a queue so a slow page cannot hold up a command. The current timeout keeps it bounded, but a queue would make the failure modes clearer.

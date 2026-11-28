@@ -24,7 +24,7 @@ export default function RetroCard({
   hover = true,
 }: RetroCardProps) {
   const hoverClass = hover
-    ? 'transition-all duration-150 ease-out hover:-translate-y-1 hover:shadow-brutal-lg'
+    ? 'transition-[transform,box-shadow] duration-150 ease-out hover:-translate-y-1 hover:shadow-brutal-lg'
     : '';
 
   return (

@@ -1,0 +1,30 @@
+---
+number: "05"
+title: Bookmark Graveyard Bot
+summary: A Telegram bot that saves useful links and sends scheduled reminders so saved posts actually get revisited.
+type: Telegram utility
+role: Independent project
+timeline: "2024"
+order: 5
+featured: false
+accent: blue
+tech:
+  - NestJS
+  - Telegraf
+  - PostgreSQL
+  - TypeORM
+  - TypeScript
+githubUrl: https://github.com/YanMyoAungg/bookmark-graveyard-bot
+---
+
+## Overview
+
+Bookmark Graveyard is a Telegram bot for links you want to read later. It stores the URL, scrapes the page title, tags the domain, and sends reminders at a schedule the user chooses.
+
+## How it works
+
+The bot is a NestJS application built with Telegraf. Bookmarks, tags, user settings, and reading patterns live in PostgreSQL through TypeORM. A scheduled job checks reminders every minute, and a small keep-alive job prevents the free hosting instance from spinning down.
+
+## Features
+
+Save any URL, list and filter bookmarks, manage tags and reminder settings, see reading stats, and remove duplicates. The bot also supports a trending broadcast and a health endpoint.

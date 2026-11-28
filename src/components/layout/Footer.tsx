@@ -1,4 +1,5 @@
-import { socialLinks } from '../../data/social';
+import Link from 'next/link';
+import { socialLinks } from '@/lib/site';
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -6,23 +7,33 @@ export default function Footer() {
   return (
     <footer className="border-t-3 border-ink bg-cream-dark/50">
       <div className="section-container py-8">
-        <div className="flex flex-col md:flex-row items-center justify-between gap-4">
-          <span className="font-display text-sm text-ink">
+        <div className="flex flex-col items-center justify-between gap-4 md:flex-row">
+          <Link href="/" className="font-display text-sm text-ink">
             YAN MYO AUNG
-          </span>
+          </Link>
 
-          <div className="flex items-center gap-4">
+          <div className="flex flex-wrap items-center justify-center gap-4">
             {socialLinks.map((link) => (
               <a
                 key={link.label}
-                href={link.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="font-bold font-body text-xs text-ink hover:text-coral transition-colors uppercase tracking-wide"
+                href={link.href}
+                target={link.href.startsWith('mailto:') ? undefined : '_blank'}
+                rel={
+                  link.href.startsWith('mailto:')
+                    ? undefined
+                    : 'noopener noreferrer'
+                }
+                className="font-body text-xs font-bold uppercase tracking-wide text-ink transition-colors hover:text-coral-dark"
               >
-                {link.icon === 'email' ? 'Email' : link.label}
+                {link.label}
               </a>
             ))}
+            <Link
+              href="/resume"
+              className="font-body text-xs font-bold uppercase tracking-wide text-ink transition-colors hover:text-coral-dark"
+            >
+              Resume
+            </Link>
           </div>
 
           <span className="font-body text-xs text-ink-light">

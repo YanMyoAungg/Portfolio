@@ -5,38 +5,38 @@ export type ExperienceEntry = {
   period: string;
   description: string;
   technologies: string[];
-  accent: "coral" | "blue" | "yellow" | "pink";
+  accent: 'coral' | 'blue' | 'yellow' | 'pink';
 };
 
 export const experience: ExperienceEntry[] = [
   {
-    id: "passiongeek",
-    company: "PassionGeek",
-    role: "Frontend Developer",
-    period: "February 2026 – July 2026",
+    id: 'passiongeek',
+    company: 'PassionGeek',
+    role: 'Frontend Developer',
+    period: 'February 2026 – July 2026',
     description:
-      "Building modern frontend applications with React and TypeScript. Collaborating with cross-functional teams to deliver high-quality user interfaces.",
-    technologies: ["React", "TypeScript", "Next.js", "Tailwind CSS"],
-    accent: "coral",
+      'Built HRMS and marketing features with React, Next.js, Zustand, Redux Toolkit, and TanStack Query. Integrated REST APIs and shipped responsive, accessible interfaces with designers.',
+    technologies: ['React', 'Next.js', 'TypeScript', 'Zustand', 'TanStack Query'],
+    accent: 'coral',
   },
   {
-    id: "gnext",
-    company: "G-Next",
-    role: "React / Next.js Developer",
-    period: "May 2024 – January 2026",
+    id: 'gnext',
+    company: 'G-Next',
+    role: 'React / Next.js Developer',
+    period: 'May 2024 – January 2026',
     description:
-      "Developed and maintained web applications using React and Next.js. Worked on frontend architecture, component design, and API integrations.",
-    technologies: ["React", "Next.js", "TypeScript", "Tailwind CSS", "Node.js"],
-    accent: "blue",
+      'Built production features for a hybrid e-commerce and social platform using React, Next.js, and NestJS. Worked across frontend architecture, component design, and API integration.',
+    technologies: ['React', 'Next.js', 'NestJS', 'TypeScript', 'REST APIs'],
+    accent: 'blue',
   },
   {
-    id: "host-myanmar",
-    company: "Host Myanmar",
-    role: "Junior Developer",
-    period: "September 2023 – April 2024",
+    id: 'host-myanmar',
+    company: 'Host Myanmar',
+    role: 'Junior Developer',
+    period: 'September 2023 – April 2024',
     description:
-      "Built full-stack web applications with Laravel and Livewire. Gained experience with backend development, database design, and server-side rendering.",
-    technologies: ["Laravel", "Livewire", "PHP", "MySQL", "JavaScript"],
-    accent: "yellow",
+      'Built Laravel HR modules for salary, attendance, and invoicing. Delivered Filament and Livewire delivery-management features, PDF exports, and database design for NGO-facing applications.',
+    technologies: ['Laravel', 'Livewire', 'PHP', 'MySQL', 'JavaScript'],
+    accent: 'yellow',
   },
 ];

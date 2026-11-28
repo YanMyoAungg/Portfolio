@@ -1,0 +1,28 @@
+---
+title: Building RAG Sourcebook
+description: How a small document Q&A app turns uploaded text into source-grounded answers with local embeddings, pgvector, and MCP tools.
+date: "2026-11-29"
+tags:
+  - RAG
+  - PostgreSQL
+  - MCP
+draft: false
+---
+
+## The problem
+
+Most “chat with your documents” demos skip the part that matters: showing where an answer came from. I wanted a small system where I could upload a handful of text files, ask a question, and see the exact passages used to answer it — or get a clear refusal when the documents did not contain the answer.
+
+## The pipeline
+
+The app accepts `.txt` and `.md` files. Each document is split into overlapping chunks, embedded locally with a small MiniLM model, and stored in PostgreSQL using pgvector.
+
+When a question arrives, the server embeds it, retrieves the closest chunks by cosine similarity, and passes only those passages to the chat model. The response streams back with citations, and the UI shows the retrieved context next to the answer.
+
+## The part I care about
+
+The relevance threshold is the interesting design decision. Retrieval always returns *something*, so a similarity search can quietly produce irrelevant context and a confident-sounding answer. The server compares the best score against a calibrated threshold and abstains when the documents do not support the question.
+
+## Also an MCP server
+
+The same retrieval services are exposed as MCP tools, so an agent can search the document set or fetch a specific document without going through the web UI. One pipeline, two interfaces.

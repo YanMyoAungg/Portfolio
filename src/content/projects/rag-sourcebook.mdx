@@ -1,0 +1,31 @@
+---
+number: "04"
+title: RAG Sourcebook
+summary: Upload text or Markdown documents, ask questions, and get answers grounded in the uploaded sources with citations.
+type: AI knowledge base
+role: RAG and full-stack implementation
+timeline: "2026"
+order: 4
+featured: true
+accent: pink
+tech:
+  - RAG
+  - pgvector
+  - PostgreSQL
+  - LangChain.js
+  - MCP
+  - React
+liveUrl: https://rag-sourcebook-client.vercel.app/
+---
+
+## Overview
+
+RAG Sourcebook turns a folder of documents into a small, inspectable knowledge base. It accepts `.txt` and `.md` files, stores their content in PostgreSQL, and retrieves relevant passages when a question is asked.
+
+## How it works
+
+Documents are split into overlapping chunks, embedded locally, and stored in a pgvector column. Retrieval uses cosine similarity to select the strongest passages, and the answer is generated only from that context. When nothing passes the relevance threshold, the app abstains instead of inventing an answer.
+
+## Stack
+
+A Hono API on Node, PostgreSQL with pgvector, LangChain.js, local MiniLM embeddings, an MCP endpoint, and a React client.

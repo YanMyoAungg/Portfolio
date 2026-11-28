@@ -1,0 +1,30 @@
+---
+title: Designing Multi-Tenant Data Isolation
+description: A practical comparison of schema-per-tenant and shared-schema row-level security, and the trade-offs that decide which one fits.
+date: "2026-11-20"
+tags:
+  - PostgreSQL
+  - Architecture
+  - Multi-tenancy
+draft: false
+---
+
+## Two ways to keep tenants apart
+
+There are two common shapes for multi-tenant PostgreSQL.
+
+**Schema-per-tenant** gives every tenant its own schema. Shared tables live in `public`, while tenant data lives in `tenant_<slug>`. Provisioning clones a template schema, and every query runs against the tenant’s schema.
+
+**Shared-schema with row-level security** keeps all tenants in the same tables and adds a `tenant_id` column to every tenant-owned row. A transaction sets a tenant context, and PostgreSQL policies filter every query automatically.
+
+## What each one buys you
+
+Schema-per-tenant has a clean boundary. It is easy to explain, easy to inspect, and a missing `tenant_id` filter cannot leak another tenant’s rows. The cost is operational: migrations have to run across every schema, and provisioning becomes part of the application.
+
+Shared-schema with RLS has a simpler migration path and a single set of tables. The cost is that the tenant context must be set correctly on every transaction. A missed `set_config` is not a small bug.
+
+## What I look for
+
+I start with the operational question: how many tenants, how often do schemas change, and who runs migrations? If the answer is “many tenants and frequent changes,” shared-schema usually wins. If isolation is the dominant requirement and the tenant count is modest, schema-per-tenant is easier to reason about.
+
+Either way, the database should enforce the boundary, not the application code alone.
