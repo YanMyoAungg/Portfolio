@@ -54,6 +54,9 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       className={`${bungee.variable} ${dmSans.variable} ${jetbrainsMono.variable}`}
     >
       <body className="bg-cream text-ink font-body antialiased">
+        <noscript>
+          <style>{`.reveal { opacity: 1; transform: none; }`}</style>
+        </noscript>
         <a href="#main" className="skip-link">
           Skip to content
         </a>
