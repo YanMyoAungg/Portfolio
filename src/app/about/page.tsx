@@ -1,8 +1,8 @@
-import type { Metadata } from 'next';
-import PageHeader from '@/components/ui/PageHeader';
-import RetroButton from '@/components/ui/RetroButton';
-import RetroCard from '@/components/ui/RetroCard';
-import { resume } from '@/data/resume';
+import type { Metadata } from "next";
+import PageHeader from "@/components/ui/PageHeader";
+import RetroButton from "@/components/ui/RetroButton";
+import RetroCard from "@/components/ui/RetroCard";
+import { resume } from "@/data/resume";
 
 type CareerMilestone = {
   period: string;
@@ -11,67 +11,63 @@ type CareerMilestone = {
   work: string;
   stack?: string;
   gained: string;
-  accent: 'coral' | 'blue' | 'yellow' | 'pink';
+  accent: "coral" | "blue" | "yellow" | "pink";
 };
 
 const milestoneAccent = {
-  coral: { border: 'border-l-coral', bg: 'bg-coral/10' },
-  blue: { border: 'border-l-retro-blue', bg: 'bg-retro-blue/20' },
-  yellow: { border: 'border-l-retro-yellow', bg: 'bg-retro-yellow/30' },
-  pink: { border: 'border-l-retro-pink', bg: 'bg-retro-pink/20' },
+  coral: { border: "border-l-coral", bg: "bg-coral/10" },
+  blue: { border: "border-l-retro-blue", bg: "bg-retro-blue/20" },
+  yellow: { border: "border-l-retro-yellow", bg: "bg-retro-yellow/30" },
+  pink: { border: "border-l-retro-pink", bg: "bg-retro-pink/20" },
 };
 
 const careerMilestones: CareerMilestone[] = [
   {
-    period: '2023 – 2024',
-    company: 'Host Myanmar',
-    role: 'Junior Developer',
-    work:
-      'I worked from database design through implementation on HR, invoicing, delivery-management, ERP, accounting, and LMS features. Most of the job was understanding how a process actually ran before turning it into software.',
-    stack: 'PHP, Laravel, MySQL',
+    period: "2023 – 2024",
+    company: "Host Myanmar",
+    role: "Junior Developer",
+    work: "I worked from database design through implementation on HR, invoicing, delivery-management, ERP, accounting, and LMS features. Most of the job was understanding how a process actually ran before turning it into software.",
+    stack: "PHP, Laravel, MySQL",
     gained:
-      'Software became a responsibility, not just a task. I learned to talk to customers, question requirements, and understand the problem before writing code.',
-    accent: 'coral',
+      "Software became a responsibility, not just a task. I learned to talk to customers, question requirements, and understand the problem before writing code.",
+    accent: "coral",
   },
   {
-    period: '2024 – 2026',
-    company: 'G-Next',
-    role: 'React / Next.js Developer',
-    work:
-      'I moved into React and Next.js, with some NestJS on the backend, on a hybrid e-commerce and social platform. I turned Figma flows into responsive interfaces, shipped production features, and refactored shared components as the product changed.',
-    stack: 'React, Next.js, NestJS, TypeScript',
+    period: "2024 – 2026",
+    company: "G-Next",
+    role: "React / Next.js Developer",
+    work: "I moved into React and Next.js, with some NestJS on the backend, on a hybrid e-commerce and social platform. I turned Figma flows into responsive interfaces, shipped production features, and refactored shared components as the product changed.",
+    stack: "React, Next.js, NestJS, TypeScript",
     gained:
-      'I learned that getting something to work is only half the job. I started caring about maintainable code, clearer boundaries, and explaining my thinking to colleagues from different cultures and professional backgrounds.',
-    accent: 'blue',
+      "I learned that getting something to work is only half the job. I started caring about maintainable code, clearer boundaries, and explaining my thinking to colleagues from different cultures and professional backgrounds.",
+    accent: "blue",
   },
   {
-    period: '2026',
-    company: 'PG Myanmar',
-    role: 'Frontend Developer',
-    work:
-      'I worked on HRMS and marketing products, integrating REST APIs and working closely with designers to get the interface right.',
-    stack: 'React, Next.js, Zustand, Redux Toolkit, TanStack Query',
+    period: "2026",
+    company: "PG Myanmar",
+    role: "Frontend Developer",
+    work: "I worked on HRMS and marketing products, integrating REST APIs and working closely with designers to get the interface right.",
+    stack: "React, Next.js, Zustand, Redux Toolkit, TanStack Query",
     gained:
-      'The work became less about code and more about people. I learned to listen, share my perspective without forcing it, and support teammates beyond the ticket. That changed how I measure a good engineer.',
-    accent: 'yellow',
+      "The work became less about code and more about people. I learned to listen, share my perspective without forcing it, and support teammates beyond the ticket. That changed how I measure a good engineer.",
+    accent: "yellow",
   },
   {
-    period: 'Ongoing',
-    company: 'Freelance',
-    role: 'Independent',
-    work:
-      'I take on projects where I handle the planning, build, and delivery directly with the client.',
+    period: "Ongoing",
+    company: "Freelance",
+    role: "Independent",
+    work: "I take on projects where I handle the planning, build, and delivery directly with the client.",
     gained:
-      'Ownership. Without a team around me, I had to get comfortable with ambiguity, make decisions with incomplete information, and be accountable for the whole outcome.',
-    accent: 'pink',
+      "Ownership. Without a team around me, I had to get comfortable with ambiguity, make decisions with incomplete information, and be accountable for the whole outcome.",
+    accent: "pink",
   },
 ];
 
 export const metadata: Metadata = {
-  title: 'About',
+  title: "About",
   description:
-    'Yan Myo Aung is a self-taught full-stack developer in Yangon, Myanmar, interested in hard problems, AI integrations, and the whole product lifecycle.',
-  alternates: { canonical: '/about' },
+    "Yan Myo Aung is a self-taught full-stack developer in Yangon, Myanmar, interested in hard problems, AI integrations, and the whole product lifecycle.",
+  alternates: { canonical: "/about" },
 };
 
 export default function AboutPage() {
@@ -80,7 +76,7 @@ export default function AboutPage() {
       <PageHeader
         label="About"
         title="Who I am"
-        intro="A self-taught developer who learns by building and likes the part where the problem is still messy."
+        intro="I’m a self-taught software developer driven by curiosity and the satisfaction of solving difficult problems."
       />
 
       <div className="mb-8 max-w-3xl space-y-3 font-body text-base leading-relaxed text-ink-light">
@@ -137,7 +133,7 @@ export default function AboutPage() {
 
                     {milestone.stack && (
                       <p className="mt-2 font-body text-xs leading-relaxed text-ink-light">
-                        <span className="font-bold text-ink">Stack:</span>{' '}
+                        <span className="font-bold text-ink">Stack:</span>{" "}
                         {milestone.stack}
                       </p>
                     )}
@@ -160,13 +156,21 @@ export default function AboutPage() {
 
           <div>
             <h2 className="mb-3 font-display text-2xl">Now</h2>
-            <p className="font-body text-base leading-relaxed text-ink-light">
-              These days I focus on full-stack delivery, AI integrations, and
-              CI/CD. I&rsquo;m also studying machine learning through the
-              University of Tokyo&rsquo;s GCI program. I&rsquo;m still early in
-              that part of the journey, but I like having something new to
-              struggle with.
-            </p>
+            <div className="space-y-3 font-body text-base leading-relaxed text-ink-light">
+              <p>
+                I&rsquo;m focused on full-stack development, AI integrations,
+                and improving how I build and deliver software. AI has also
+                changed how I learn, helping me explore unfamiliar technologies
+                and get hands-on much faster without skipping the fundamentals.
+              </p>
+              <p>
+                My interest in AI goes beyond application-level integrations. I
+                want to understand how it actually works under the hood, which
+                led me to explore machine learning. I was selected for the
+                University of Tokyo&rsquo;s GCI program, where I&rsquo;m now
+                building that foundation.
+              </p>
+            </div>
           </div>
 
           <div>
@@ -179,9 +183,9 @@ export default function AboutPage() {
               </p>
               <p>
                 I&rsquo;m not afraid of unfamiliar technologies, but I
-                don&rsquo;t believe in adopting something just because it&rsquo;s
-                new or popular. I prefer understanding the trade-offs and
-                choosing what actually makes sense for the problem.
+                don&rsquo;t believe in adopting something just because
+                it&rsquo;s new or popular. I prefer understanding the trade-offs
+                and choosing what actually makes sense for the problem.
               </p>
               <p>
                 I value simplicity, maintainability, and thoughtful engineering.
