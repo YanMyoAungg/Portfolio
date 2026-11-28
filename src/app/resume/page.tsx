@@ -53,7 +53,7 @@ export default function ResumePage() {
             <article key={`${job.company}-${job.period}`}>
               <div className="flex flex-col justify-between gap-1 sm:flex-row sm:items-baseline">
                 <h3 className="font-display text-base">
-                  {job.company} — {job.role}
+                  {job.company} / {job.role}
                 </h3>
                 <span className="font-body text-xs font-bold text-ink-light">
                   {job.period}

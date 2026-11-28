@@ -43,7 +43,7 @@ export default function Hero() {
           </p>
 
           <p className="mb-8 max-w-xl font-body text-base leading-relaxed text-ink-light text-balance md:text-lg">
-            I build production web applications end to end — from the interface
+            I build production web applications end to end, from the interface
             and APIs to deployment. I care about clean architecture, clear
             boundaries, and systems that stay easy to change.
           </p>

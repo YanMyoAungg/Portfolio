@@ -44,7 +44,7 @@ export default function Experience() {
                       <h3 className="font-display text-base text-ink">
                         {job.company}
                       </h3>
-                      <span className="font-body text-xs text-ink-light">—</span>
+                      <span className="font-body text-xs text-ink-light">/</span>
                       <span className="font-body text-sm font-bold text-coral-dark">
                         {job.role}
                       </span>

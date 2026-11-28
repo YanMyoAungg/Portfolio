@@ -3,7 +3,7 @@ export const siteUrl =
 
 export const siteName = 'Yan Myo Aung';
 
-export const siteTitle = 'Yan Myo Aung — Full Stack Developer';
+export const siteTitle = 'Yan Myo Aung | Full Stack Developer';
 
 export const siteDescription =
   'Full-stack developer building production web applications with React, Next.js, NestJS, PostgreSQL, and Laravel.';

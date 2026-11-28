@@ -1,16 +1,16 @@
-# Yan Myo Aung — Portfolio
+# Yan Myo Aung | Portfolio
 
 A multi-page portfolio built with Next.js App Router, TypeScript, Tailwind CSS 3, and MDX.
 
 ## Pages
 
-- `/` — home, selected work, experience, stack, contact
-- `/projects` — project archive
-- `/projects/[slug]` — individual project pages
-- `/blog` — writing index
-- `/blog/[slug]` — MDX posts
-- `/about` — profile and approach
-- `/resume` — HTML resume with a generated PDF
+- `/`: home, selected work, experience, stack, contact
+- `/projects`: project archive
+- `/projects/[slug]`: individual project pages
+- `/blog`: writing index
+- `/blog/[slug]`: MDX posts
+- `/about`: profile and approach
+- `/resume`: HTML resume with a generated PDF
 
 ## Development
 

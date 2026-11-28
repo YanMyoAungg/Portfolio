@@ -141,11 +141,11 @@ export const resume = {
   education: [
     {
       institution: 'NCC Education (University of Greenwich)',
-      program: 'Computer Science — Level 4 and Level 5 Diplomas in Computing',
+      program: 'Computer Science: Level 4 and Level 5 Diplomas in Computing',
       period: '2024 – 2026',
       details: [
-        'L4DC — Level 4 Diploma in Computing (Completed)',
-        'L5DC — Level 5 Diploma in Computing (Completed)',
+        'L4DC: Level 4 Diploma in Computing (Completed)',
+        'L5DC: Level 5 Diploma in Computing (Completed)',
       ],
     },
     {
