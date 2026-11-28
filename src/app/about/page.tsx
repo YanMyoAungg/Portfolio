@@ -4,6 +4,69 @@ import RetroButton from '@/components/ui/RetroButton';
 import RetroCard from '@/components/ui/RetroCard';
 import { resume } from '@/data/resume';
 
+type CareerMilestone = {
+  period: string;
+  company: string;
+  role: string;
+  work: string;
+  stack?: string;
+  gained: string;
+  accent: 'coral' | 'blue' | 'yellow' | 'pink';
+};
+
+const milestoneAccent = {
+  coral: { border: 'border-l-coral', bg: 'bg-coral/10' },
+  blue: { border: 'border-l-retro-blue', bg: 'bg-retro-blue/20' },
+  yellow: { border: 'border-l-retro-yellow', bg: 'bg-retro-yellow/30' },
+  pink: { border: 'border-l-retro-pink', bg: 'bg-retro-pink/20' },
+};
+
+const careerMilestones: CareerMilestone[] = [
+  {
+    period: '2023 – 2024',
+    company: 'Host Myanmar',
+    role: 'Junior Developer',
+    work:
+      'I worked from database design through implementation on HR, invoicing, delivery-management, ERP, accounting, and LMS features. Most of the job was understanding how a process actually ran before turning it into software.',
+    stack: 'PHP, Laravel, MySQL',
+    gained:
+      'Software became a responsibility, not just a task. I learned to talk to customers, question requirements, and understand the problem before writing code.',
+    accent: 'coral',
+  },
+  {
+    period: '2024 – 2026',
+    company: 'G-Next',
+    role: 'React / Next.js Developer',
+    work:
+      'I moved into React and Next.js, with some NestJS on the backend, on a hybrid e-commerce and social platform. I turned Figma flows into responsive interfaces, shipped production features, and refactored shared components as the product changed.',
+    stack: 'React, Next.js, NestJS, TypeScript',
+    gained:
+      'I learned that getting something to work is only half the job. I started caring about maintainable code, clearer boundaries, and explaining my thinking to colleagues from different cultures and professional backgrounds.',
+    accent: 'blue',
+  },
+  {
+    period: '2026',
+    company: 'PG Myanmar',
+    role: 'Frontend Developer',
+    work:
+      'I worked on HRMS and marketing products, integrating REST APIs and working closely with designers to get the interface right.',
+    stack: 'React, Next.js, Zustand, Redux Toolkit, TanStack Query',
+    gained:
+      'The work became less about code and more about people. I learned to listen, share my perspective without forcing it, and support teammates beyond the ticket. That changed how I measure a good engineer.',
+    accent: 'yellow',
+  },
+  {
+    period: 'Ongoing',
+    company: 'Freelance',
+    role: 'Independent',
+    work:
+      'I take on projects where I handle the planning, build, and delivery directly with the client.',
+    gained:
+      'Ownership. Without a team around me, I had to get comfortable with ambiguity, make decisions with incomplete information, and be accountable for the whole outcome.',
+    accent: 'pink',
+  },
+];
+
 export const metadata: Metadata = {
   title: 'About',
   description:
@@ -41,55 +104,57 @@ export default function AboutPage() {
         <div className="space-y-8">
           <div>
             <h2 className="mb-3 font-display text-2xl">How I got here</h2>
-            <div className="space-y-3 font-body text-base leading-relaxed text-ink-light">
-              <p>
-                Host Myanmar was my first proper job, and it changed what I
-                thought the work was. I started as a junior developer working
-                from database design through implementation on HR, invoicing,
-                delivery-management, ERP, accounting, and LMS features with PHP
-                and Laravel. But the bigger lesson was that software is a
-                responsibility, not just a task. I had to talk to customers,
-                understand how their work actually ran, and translate what they
-                described into something the system could do. I stopped treating
-                requirements as a list of features and started treating them as
-                problems to understand first.
-              </p>
-              <p>
-                G-Next is where I learned that getting something to work is only
-                half the job. I moved into React and Next.js, with some NestJS
-                on the backend, on a hybrid e-commerce and social platform. I
-                turned Figma flows into responsive interfaces, shipped
-                production features, and refactored shared components as the
-                product changed. That was when I started caring about smaller
-                components, clearer boundaries, and leaving things easier for
-                the next person. I also worked with colleagues from different
-                cultures and professional backgrounds, which forced me to
-                explain my thinking more clearly and listen when someone saw the
-                problem differently. It made me more deliberate about both the
-                code I wrote and the way I communicated it.
-              </p>
-              <p>
-                PG Myanmar is where the work became less about code and more
-                about people. I worked on HRMS and marketing products with
-                React, Next.js, Zustand, Redux Toolkit, and TanStack Query,
-                integrating REST APIs and working closely with designers. The
-                technical work was only part of the job. The bigger shift was in
-                how I worked with people. I learned to listen more, ask
-                colleagues what was actually slowing them down, and share my
-                perspective without making it the only perspective. I also tried
-                to support the team beyond the ticket, professionally and
-                personally. That period changed how I measure a good engineer.
-                It isn&rsquo;t just the code someone ships. It&rsquo;s how they
-                work with the people around them.
-              </p>
-              <p>
-                Freelance work taught me what ownership actually feels like.
-                Those projects usually mean handling the planning, the build,
-                and the delivery directly with the client. Without a team around
-                me, I had to get comfortable with ambiguity and make decisions
-                with incomplete information. It made me more accountable for the
-                whole outcome, not just my part of it.
-              </p>
+            <div className="space-y-6">
+              {careerMilestones.map((milestone) => {
+                const accent = milestoneAccent[milestone.accent];
+
+                return (
+                  <article
+                    key={`${milestone.company}-${milestone.period}`}
+                    className={`border-y-2 border-r-2 border-l-4 border-y-ink border-r-ink bg-white p-5 shadow-brutal-sm ${accent.border}`}
+                  >
+                    <div className="mb-2 flex flex-wrap items-center gap-2">
+                      <span className="border-2 border-ink bg-cream px-2 py-0.5 font-body text-[10px] font-bold uppercase tracking-wide text-ink">
+                        {milestone.period}
+                      </span>
+                      <span className="font-body text-[10px] font-bold uppercase tracking-widest text-ink-light">
+                        {milestone.role}
+                      </span>
+                    </div>
+
+                    <h3 className="font-display text-xl leading-tight text-ink">
+                      {milestone.company}
+                    </h3>
+
+                    <div className="mt-3">
+                      <p className="font-body text-[10px] font-bold uppercase tracking-widest text-ink-light">
+                        The work
+                      </p>
+                      <p className="mt-1 font-body text-sm leading-relaxed text-ink-light">
+                        {milestone.work}
+                      </p>
+                    </div>
+
+                    {milestone.stack && (
+                      <p className="mt-2 font-body text-xs leading-relaxed text-ink-light">
+                        <span className="font-bold text-ink">Stack:</span>{' '}
+                        {milestone.stack}
+                      </p>
+                    )}
+
+                    <div
+                      className={`mt-4 border-l-4 p-3 ${accent.border} ${accent.bg}`}
+                    >
+                      <p className="font-display text-[10px] uppercase tracking-wider text-ink">
+                        What I gained
+                      </p>
+                      <p className="mt-1 font-body text-sm leading-relaxed text-ink-light">
+                        {milestone.gained}
+                      </p>
+                    </div>
+                  </article>
+                );
+              })}
             </div>
           </div>
 
