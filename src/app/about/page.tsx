@@ -76,7 +76,7 @@ export default function AboutPage() {
       <PageHeader
         label="About"
         title="Who I am"
-        intro="I’m a self-taught software developer driven by curiosity and the satisfaction of solving difficult problems."
+        intro="A self-taught developer who learns by building and likes the part where the problem is still messy."
       />
 
       <div className="mb-8 max-w-3xl space-y-3 font-body text-base leading-relaxed text-ink-light">
