@@ -34,6 +34,39 @@ test('projects index lists every project', async ({ page }) => {
   expect(hrefs.sort()).toEqual(
     projects.map((project) => `/projects/${project.slug}`).sort()
   );
+
+  await expect(
+    page.getByText(/This archive includes only work I have permission to share/)
+  ).toBeVisible();
+});
+
+test('public project shows live and GitHub links', async ({ page }) => {
+  await page.goto('/projects/rag-sourcebook');
+
+  const article = page.locator('article');
+
+  await expect(
+    article.getByRole('link', { name: /Live site/i })
+  ).toHaveAttribute('href', 'https://rag-sourcebook-client.vercel.app/');
+  await expect(
+    article.getByRole('link', { name: /GitHub/i })
+  ).toHaveAttribute(
+    'href',
+    'https://github.com/YanMyoAungg/rag-sourcebook-client'
+  );
+});
+
+test('project without a public repo shows only the live link', async ({
+  page,
+}) => {
+  await page.goto('/projects/shay-saung');
+
+  const article = page.locator('article');
+
+  await expect(
+    article.getByRole('link', { name: /Live site/i })
+  ).toHaveAttribute('href', 'https://www.shay-saung.com/');
+  await expect(article.getByRole('link', { name: /GitHub/i })).toHaveCount(0);
 });
 
 for (const project of projects) {
