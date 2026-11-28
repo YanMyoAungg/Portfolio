@@ -7,7 +7,7 @@ import { resume } from '@/data/resume';
 export const metadata: Metadata = {
   title: 'About',
   description:
-    'Yan Myo Aung is a full-stack developer in Yangon, Myanmar, building production web applications, AI integrations, and CI/CD workflows.',
+    'Yan Myo Aung is a self-taught full-stack developer in Yangon, Myanmar, interested in hard problems, AI integrations, and the whole product lifecycle.',
   alternates: { canonical: '/about' },
 };
 
@@ -17,101 +17,119 @@ export default function AboutPage() {
       <PageHeader
         label="About"
         title="Who I am"
-        intro="I’m a self-taught software developer driven by curiosity and the satisfaction of solving difficult problems."
+        intro="A self-taught developer who learns by building and likes the part where the problem is still messy."
       />
 
       <div className="mb-8 max-w-3xl space-y-3 font-body text-base leading-relaxed text-ink-light">
-        <h2 className="font-display text-2xl text-ink">Why I build</h2>
         <p>
-          I love exploring unfamiliar technologies, diving into things I
-          don&rsquo;t fully understand, and figuring out how to make them work.
-          Whether it&rsquo;s building software, tackling a complex engineering
-          challenge, or experimenting with AI, I&rsquo;m always looking for
-          something new to learn and something challenging to solve.
+          I learn by building, usually by picking something I don&rsquo;t fully
+          understand and staying with it until it makes sense. The best part is
+          that moment when a problem that made no sense finally clicks. I get
+          bored when the work becomes predictable, so I keep looking for
+          problems that push me to learn something new.
         </p>
         <p>
-          For me, the best part isn&rsquo;t just getting things done. It&rsquo;s
-          getting stuck, figuring it out, and discovering what I&rsquo;m capable
-          of along the way.
+          AI is what I&rsquo;m exploring most right now, but it isn&rsquo;t the
+          whole story. I&rsquo;m interested in how a product moves from a
+          business problem to a data model, an API, an interface, and the
+          deployment and maintenance that follow. I like being involved in the
+          whole thing, not just one slice.
         </p>
       </div>
 
       <div className="grid items-start gap-8 md:grid-cols-[1.6fr_1fr]">
         <div className="space-y-8">
           <div>
-            <h2 className="mb-3 font-display text-2xl">The path here</h2>
+            <h2 className="mb-3 font-display text-2xl">How I got here</h2>
             <div className="space-y-3 font-body text-base leading-relaxed text-ink-light">
               <p>
-                I started at Host Myanmar as a junior developer, working from
-                database design through implementation. I built HR, invoicing,
+                Host Myanmar was my first proper job, and it changed what I
+                thought the work was. I started as a junior developer working
+                from database design through implementation on HR, invoicing,
                 delivery-management, ERP, accounting, and LMS features with PHP
-                and Laravel. That work taught me how much of software is really
-                about understanding a workflow before choosing a framework.
+                and Laravel. But the bigger lesson was that software is a
+                responsibility, not just a task. I had to talk to customers,
+                understand how their work actually ran, and translate what they
+                described into something the system could do. I stopped treating
+                requirements as a list of features and started treating them as
+                problems to understand first.
               </p>
               <p>
-                At G-Next, I moved into React and Next.js while supporting
-                NestJS backend work on a hybrid e-commerce and social platform.
-                I shipped production features, translated Figma flows into
-                responsive interfaces, and refactored shared components as the
-                product grew.
+                G-Next is where I learned that getting something to work is only
+                half the job. I moved into React and Next.js, with some NestJS
+                on the backend, on a hybrid e-commerce and social platform. I
+                turned Figma flows into responsive interfaces, shipped
+                production features, and refactored shared components as the
+                product changed. That was when I started caring about smaller
+                components, clearer boundaries, and leaving things easier for
+                the next person. I also worked with colleagues from different
+                cultures and professional backgrounds, which forced me to
+                explain my thinking more clearly and listen when someone saw the
+                problem differently. It made me more deliberate about both the
+                code I wrote and the way I communicated it.
               </p>
               <p>
-                At PG Myanmar, I worked on HRMS and marketing products with
-                React, Next.js, Zustand, Redux Toolkit, and TanStack Query. I
-                integrated REST APIs and shipped responsive interfaces alongside
-                designers.
+                PG Myanmar is where the work became less about code and more
+                about people. I worked on HRMS and marketing products with
+                React, Next.js, Zustand, Redux Toolkit, and TanStack Query,
+                integrating REST APIs and working closely with designers. The
+                technical work was only part of the job. The bigger shift was in
+                how I worked with people. I learned to listen more, ask
+                colleagues what was actually slowing them down, and share my
+                perspective without making it the only perspective. I also tried
+                to support the team beyond the ticket, professionally and
+                personally. That period changed how I measure a good engineer.
+                It isn&rsquo;t just the code someone ships. It&rsquo;s how they
+                work with the people around them.
               </p>
               <p>
-                Outside full-time roles, I&rsquo;ve also taken on freelance
-                projects. That work meant handling the planning, build, and
-                delivery directly with the client.
-              </p>
-              <p>
-                I care about the whole slice: the data model, the API boundary,
-                and the interface that ties it together.
+                Freelance work taught me what ownership actually feels like.
+                Those projects usually mean handling the planning, the build,
+                and the delivery directly with the client. Without a team around
+                me, I had to get comfortable with ambiguity and make decisions
+                with incomplete information. It made me more accountable for the
+                whole outcome, not just my part of it.
               </p>
             </div>
           </div>
 
           <div>
-            <h2 className="mb-3 font-display text-2xl">Currently</h2>
+            <h2 className="mb-3 font-display text-2xl">Now</h2>
             <p className="font-body text-base leading-relaxed text-ink-light">
-              I focus on full-stack delivery, AI integrations, and CI/CD. I care
-              about clean architecture, context engineering, and building agent
-              workflows that keep a codebase maintainable as it grows. I&rsquo;m
-              also studying machine learning through the University of
-              Tokyo&rsquo;s GCI program.
+              These days I focus on full-stack delivery, AI integrations, and
+              CI/CD. I&rsquo;m also studying machine learning through the
+              University of Tokyo&rsquo;s GCI program. I&rsquo;m still early in
+              that part of the journey, but I like having something new to
+              struggle with.
             </p>
           </div>
 
           <div>
             <h2 className="mb-3 font-display text-2xl">How I work</h2>
-            <ol className="list-decimal space-y-2 pl-5 font-body text-base leading-relaxed text-ink-light">
-              <li>
-                Discuss the problem with an agent, challenge assumptions, and
-                write the plan.
-              </li>
-              <li>
-                Choose the stack and document the architecture, decisions, and
-                conventions.
-              </li>
-              <li>
-                Design the project structure, database schema, and migration
-                system.
-              </li>
-              <li>
-                Set coding standards, agent rules, and context management.
-              </li>
-              <li>
-                Build the agent workflow: tool boundaries, review loops, and
-                task handoffs.
-              </li>
-              <li>Add CI/CD and deployment from the start.</li>
-            </ol>
-            <p className="mt-3 font-body text-base leading-relaxed text-ink-light">
-              The goal is a codebase that another person, or another agent, can
-              pick up without guessing.
-            </p>
+            <div className="space-y-3 font-body text-base leading-relaxed text-ink-light">
+              <p>
+                I like to understand the problem before jumping into solutions.
+                I question assumptions, explore different approaches, and
+                experiment before settling on a direction.
+              </p>
+              <p>
+                I&rsquo;m not afraid of unfamiliar technologies, but I
+                don&rsquo;t believe in adopting something just because it&rsquo;s
+                new or popular. I prefer understanding the trade-offs and
+                choosing what actually makes sense for the problem.
+              </p>
+              <p>
+                I value simplicity, maintainability, and thoughtful engineering.
+                AI coding tools are now part of my workflow, helping me explore
+                ideas and move faster, but I still believe the responsibility
+                for decisions and the quality of the final result belongs to me.
+              </p>
+              <p>
+                For me, good software isn&rsquo;t just about getting something
+                to work. It&rsquo;s about understanding why it works and making
+                sure it continues to work well.
+              </p>
+            </div>
           </div>
 
           <div className="flex flex-wrap gap-3">
