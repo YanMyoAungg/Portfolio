@@ -1,15 +1,15 @@
-import { Compass, Puzzle } from 'lucide-react';
-import RetroButton from '@/components/ui/RetroButton';
-import { EmailIcon, GitHubIcon, LinkedInIcon } from '@/components/ui/Icons';
-import { socialLinks } from '@/lib/site';
+import { Compass, Puzzle } from "lucide-react";
+import RetroButton from "@/components/ui/RetroButton";
+import { EmailIcon, GitHubIcon, LinkedInIcon } from "@/components/ui/Icons";
+import { socialLinks } from "@/lib/site";
 
 function SocialIcon({ label }: { label: string }) {
   switch (label) {
-    case 'GitHub':
+    case "GitHub":
       return <GitHubIcon size={18} />;
-    case 'LinkedIn':
+    case "LinkedIn":
       return <LinkedInIcon size={18} />;
-    case 'Email':
+    case "Email":
       return <EmailIcon size={18} />;
     default:
       return null;
@@ -60,11 +60,13 @@ export default function Hero() {
                 <a
                   key={link.label}
                   href={link.href}
-                  target={link.href.startsWith('mailto:') ? undefined : '_blank'}
+                  target={
+                    link.href.startsWith("mailto:") ? undefined : "_blank"
+                  }
                   rel={
-                    link.href.startsWith('mailto:')
+                    link.href.startsWith("mailto:")
                       ? undefined
-                      : 'noopener noreferrer'
+                      : "noopener noreferrer"
                   }
                   className="flex h-11 w-11 items-center justify-center border-2 border-ink bg-white transition-colors hover:bg-cream-dark"
                   aria-label={link.label}
@@ -94,7 +96,7 @@ export default function Hero() {
               Problem Solver
             </div>
             <div className="mt-1 font-body text-[10px] font-bold uppercase leading-tight tracking-wide text-ink-light">
-              I enjoy the hard parts
+              Hooked on solving problems
             </div>
           </div>
           <div className="border-2 border-ink bg-retro-blue/20 p-4 shadow-brutal-sm">
