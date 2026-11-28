@@ -1,4 +1,4 @@
-import { BookOpen, Compass } from 'lucide-react';
+import { Compass, Puzzle } from 'lucide-react';
 import RetroButton from '@/components/ui/RetroButton';
 import { EmailIcon, GitHubIcon, LinkedInIcon } from '@/components/ui/Icons';
 import { socialLinks } from '@/lib/site';
@@ -80,32 +80,32 @@ export default function Hero() {
         <div className="hidden flex-col gap-3 pt-6 lg:flex">
           <div className="border-2 border-ink bg-coral/10 p-4 shadow-brutal-sm">
             <div className="mb-1 font-display text-3xl leading-none text-coral-dark">
-              3
+              3+
             </div>
-            <div className="font-body text-xs font-bold uppercase leading-tight tracking-wide text-ink-light">
-              Years of
-              <br />
-              Experience
+            <div className="font-body text-[10px] font-bold uppercase leading-tight tracking-wide text-ink-light">
+              Years of Experience
             </div>
           </div>
           <div className="border-2 border-ink bg-retro-yellow/30 p-4 shadow-brutal-sm">
             <div className="mb-1 text-ink">
-              <BookOpen size={24} strokeWidth={2.5} aria-hidden="true" />
+              <Puzzle size={22} strokeWidth={2.5} aria-hidden="true" />
             </div>
-            <div className="font-body text-xs font-bold uppercase leading-tight tracking-wide text-ink-light">
-              Full-stack
-              <br />
-              Builder
+            <div className="font-display text-sm leading-tight text-ink">
+              Problem Solver
+            </div>
+            <div className="mt-1 font-body text-[10px] font-bold uppercase leading-tight tracking-wide text-ink-light">
+              I enjoy the hard parts
             </div>
           </div>
           <div className="border-2 border-ink bg-retro-blue/20 p-4 shadow-brutal-sm">
             <div className="mb-1 text-ink">
-              <Compass size={24} strokeWidth={2.5} aria-hidden="true" />
+              <Compass size={22} strokeWidth={2.5} aria-hidden="true" />
             </div>
-            <div className="font-body text-xs font-bold uppercase leading-tight tracking-wide text-ink-light">
+            <div className="font-display text-sm leading-tight text-ink">
               Always Exploring
-              <br />
-              Stacks &amp; ideas
+            </div>
+            <div className="mt-1 font-body text-[10px] font-bold uppercase leading-tight tracking-wide text-ink-light">
+              New tech &amp; ideas
             </div>
           </div>
         </div>
