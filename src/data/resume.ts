@@ -92,7 +92,7 @@ export const resume = {
   skills: [
     {
       label: 'Languages',
-      items: ['JavaScript', 'TypeScript', 'PHP', 'SQL'],
+      items: ['JavaScript', 'TypeScript', 'PHP', 'Go', 'SQL'],
     },
     {
       label: 'Frontend',
@@ -122,11 +122,20 @@ export const resume = {
     },
     {
       label: 'Cloud & DevOps',
-      items: ['AWS', 'Docker', 'GitHub Actions', 'Vercel', 'Cloudflare', 'Render'],
+      items: [
+        'AWS',
+        'Docker',
+        'GitHub Actions',
+        'Vercel',
+        'Cloudflare',
+        'Render',
+        'DigitalOcean',
+        'Neon Postgres',
+      ],
     },
     {
       label: 'AI',
-      items: ['RAG', 'MCP', 'LangChain.js', 'Neon Postgres'],
+      items: ['RAG', 'MCP', 'LangChain.js', 'Agentic workflows'],
     },
   ],
   education: [

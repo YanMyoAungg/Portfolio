@@ -1,4 +1,4 @@
-import { BookOpen, GitFork, Sparkles } from 'lucide-react';
+import { BookOpen, Compass } from 'lucide-react';
 import RetroButton from '@/components/ui/RetroButton';
 import { EmailIcon, GitHubIcon, LinkedInIcon } from '@/components/ui/Icons';
 import { socialLinks } from '@/lib/site';
@@ -43,9 +43,9 @@ export default function Hero() {
           </p>
 
           <p className="mb-8 max-w-xl font-body text-base leading-relaxed text-ink-light text-balance md:text-lg">
-            I build production web applications with React, Next.js, NestJS,
-            PostgreSQL, and Laravel — from responsive interfaces to secure APIs
-            and deployment.
+            I build production web applications end to end — from the interface
+            and APIs to deployment. I care about clean architecture, clear
+            boundaries, and systems that stay easy to change.
           </p>
 
           <div className="flex flex-wrap items-center gap-3">
@@ -100,14 +100,13 @@ export default function Hero() {
             </div>
           </div>
           <div className="border-2 border-ink bg-retro-blue/20 p-4 shadow-brutal-sm">
-            <div className="mb-1 flex gap-2 text-ink">
-              <GitFork size={22} strokeWidth={2.5} aria-hidden="true" />
-              <Sparkles size={22} strokeWidth={2.5} aria-hidden="true" />
+            <div className="mb-1 text-ink">
+              <Compass size={24} strokeWidth={2.5} aria-hidden="true" />
             </div>
             <div className="font-body text-xs font-bold uppercase leading-tight tracking-wide text-ink-light">
-              AI &amp; RAG
+              Always Exploring
               <br />
-              Explorer
+              Stacks &amp; ideas
             </div>
           </div>
         </div>

@@ -7,7 +7,7 @@ import { resume } from '@/data/resume';
 export const metadata: Metadata = {
   title: 'About',
   description:
-    'Yan Myo Aung is a full-stack developer in Yangon, Myanmar, building production web applications with React, Next.js, NestJS, and PostgreSQL.',
+    'Yan Myo Aung is a full-stack developer in Yangon, Myanmar, building production web applications, AI integrations, and CI/CD workflows.',
   alternates: { canonical: '/about' },
 };
 
@@ -26,17 +26,17 @@ export default function AboutPage() {
             <h2 className="mb-3 font-display text-2xl">The path here</h2>
             <div className="space-y-3 font-body text-base leading-relaxed text-ink-light">
               <p>
-                I started in PHP and Laravel, building HR, invoicing, and
-                delivery-management modules. That work taught me how much of
-                software is really about understanding a workflow before
-                choosing a framework.
+                I started as a junior developer at Host Myanmar, building HR,
+                invoicing, and delivery-management modules with PHP and Laravel.
+                That work taught me how much of software is really about
+                understanding a workflow before choosing a framework.
               </p>
               <p>
-                I moved into React and Next.js at G-Next, where I worked across a
-                social-commerce product and built NestJS APIs alongside the
-                frontend. Since then I have focused on full-stack product work:
-                schema design, API contracts, state management, and the UI that
-                ties it together.
+                Since then I&rsquo;ve worked across the stack at G-Next and PG
+                Myanmar, shipping full-stack products and learning how the
+                pieces fit together. I care about the whole slice: the data
+                model, the API boundary, and the interface that ties it
+                together.
               </p>
             </div>
           </div>
@@ -44,10 +44,11 @@ export default function AboutPage() {
           <div>
             <h2 className="mb-3 font-display text-2xl">Currently</h2>
             <p className="font-body text-base leading-relaxed text-ink-light">
-              I am building AI-integrated tools with RAG and MCP, and studying
-              machine learning through the University of Tokyo&rsquo;s GCI
-              program. I am open to full-stack roles where I can own a product
-              slice end to end.
+              I focus on full-stack delivery, AI integrations, and CI/CD. I care
+              about clean architecture, clear context, and setting up agent
+              rules and workflows that keep a codebase maintainable as it grows.
+              I&rsquo;m also studying machine learning through the University of
+              Tokyo&rsquo;s GCI program.
             </p>
           </div>
 
@@ -65,6 +66,10 @@ export default function AboutPage() {
               <li>
                 Prefer the simplest implementation that the team can still
                 understand six months later.
+              </li>
+              <li>
+                Set up agent rules, context, and workflows so the codebase stays
+                understandable as it grows.
               </li>
             </ul>
           </div>
@@ -102,8 +107,7 @@ export default function AboutPage() {
               Focus
             </p>
             <p className="mt-1 font-body text-sm leading-relaxed text-ink-light">
-              Full-stack TypeScript, multi-tenant systems, and AI-integrated
-              tools.
+              Full-stack delivery, AI integrations, and CI/CD.
             </p>
           </RetroCard>
 

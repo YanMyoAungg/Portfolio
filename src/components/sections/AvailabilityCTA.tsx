@@ -15,9 +15,9 @@ export default function AvailabilityCTA() {
         something great.
       </p>
       <div className="py-6" aria-hidden="true">
-        <div className="flex animate-marquee whitespace-nowrap">
-          {[0, 1].map((copy) => (
-            <span key={copy} className="flex whitespace-nowrap">
+        <div className="flex w-max animate-marquee whitespace-nowrap will-change-transform">
+          {[0, 1, 2, 3].map((copy) => (
+            <span key={copy} className="flex flex-none whitespace-nowrap">
               {marqueeTexts.map((text) => (
                 <span
                   key={`${copy}-${text}`}

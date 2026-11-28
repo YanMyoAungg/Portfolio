@@ -5,11 +5,14 @@ import {
   SiTypescript,
   SiJavascript,
   SiPhp,
+  SiGo,
   SiNodedotjs,
   SiNestjs,
   SiLaravel,
   SiExpress,
   SiTailwindcss,
+  SiTanstack,
+  SiZod,
   SiPostgresql,
   SiMysql,
   SiMongodb,
@@ -19,8 +22,18 @@ import {
   SiGithubactions,
   SiRender,
   SiCloudflare,
+  SiDigitalocean,
+  SiNeon,
+  SiLangchain,
 } from 'react-icons/si';
-import { Cloud, Database } from 'lucide-react';
+import {
+  Cloud,
+  Code2,
+  Database,
+  Sparkles,
+  Waypoints,
+  Workflow,
+} from 'lucide-react';
 
 export type TechCategory = {
   label: string;
@@ -36,7 +49,8 @@ export const techCategories: TechCategory[] = [
       { name: 'TypeScript', icon: <SiTypescript size={14} /> },
       { name: 'JavaScript', icon: <SiJavascript size={14} /> },
       { name: 'PHP', icon: <SiPhp size={14} /> },
-      { name: 'SQL' },
+      { name: 'Go', icon: <SiGo size={14} /> },
+      { name: 'SQL', icon: <Database size={14} strokeWidth={2.5} /> },
     ],
   },
   {
@@ -50,9 +64,9 @@ export const techCategories: TechCategory[] = [
       { name: 'Express.js', icon: <SiExpress size={14} /> },
       { name: 'Laravel', icon: <SiLaravel size={14} /> },
       { name: 'Tailwind CSS', icon: <SiTailwindcss size={14} /> },
-      { name: 'TanStack Query' },
-      { name: 'Zustand' },
-      { name: 'Zod' },
+      { name: 'TanStack Query', icon: <SiTanstack size={14} /> },
+      { name: 'Zustand', icon: <Code2 size={14} strokeWidth={2.5} /> },
+      { name: 'Zod', icon: <SiZod size={14} /> },
     ],
   },
   {
@@ -63,18 +77,24 @@ export const techCategories: TechCategory[] = [
       { name: 'MySQL', icon: <SiMysql size={14} /> },
       { name: 'MongoDB', icon: <SiMongodb size={14} /> },
       { name: 'Prisma', icon: <SiPrisma size={14} /> },
-      { name: 'Drizzle ORM', icon: <Database size={14} strokeWidth={2.5} /> },
-      { name: 'pgvector' },
+      {
+        name: 'Drizzle ORM',
+        icon: <Database size={14} strokeWidth={2.5} />,
+      },
+      { name: 'pgvector', icon: <Database size={14} strokeWidth={2.5} /> },
     ],
   },
   {
-    label: 'AI & Data',
+    label: 'AI & Automation',
     color: 'pink',
     items: [
-      { name: 'RAG' },
-      { name: 'MCP' },
-      { name: 'LangChain.js' },
-      { name: 'Neon Postgres' },
+      { name: 'RAG', icon: <Sparkles size={14} strokeWidth={2.5} /> },
+      { name: 'MCP', icon: <Waypoints size={14} strokeWidth={2.5} /> },
+      { name: 'LangChain.js', icon: <SiLangchain size={14} /> },
+      {
+        name: 'Agentic workflows',
+        icon: <Workflow size={14} strokeWidth={2.5} />,
+      },
     ],
   },
   {
@@ -84,6 +104,8 @@ export const techCategories: TechCategory[] = [
       { name: 'Docker', icon: <SiDocker size={14} /> },
       { name: 'GitHub Actions', icon: <SiGithubactions size={14} /> },
       { name: 'AWS', icon: <Cloud size={14} strokeWidth={2.5} /> },
+      { name: 'DigitalOcean', icon: <SiDigitalocean size={14} /> },
+      { name: 'Neon Postgres', icon: <SiNeon size={14} /> },
       { name: 'Render', icon: <SiRender size={14} /> },
       { name: 'Vercel', icon: <SiVercel size={14} /> },
       { name: 'Cloudflare', icon: <SiCloudflare size={14} /> },

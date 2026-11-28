@@ -10,8 +10,8 @@ export type ExperienceEntry = {
 
 export const experience: ExperienceEntry[] = [
   {
-    id: 'passiongeek',
-    company: 'PassionGeek',
+    id: 'pg-myanmar',
+    company: 'PG Myanmar',
     role: 'Frontend Developer',
     period: 'February 2026 – July 2026',
     description:

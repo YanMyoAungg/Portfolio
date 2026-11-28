@@ -37,7 +37,7 @@ export default function Contact() {
 
           <p className="mb-8 font-body text-base leading-relaxed text-ink-light text-balance">
             Open to full-time full-stack roles and select freelance projects.
-            Based in Yangon, Myanmar (UTC+6:30), remote-friendly.
+            Based in Yangon, Myanmar, remote-friendly.
           </p>
 
           <div className="mb-12 flex flex-col items-center justify-center gap-3 sm:flex-row">

@@ -12,19 +12,20 @@ export default function AboutPreview() {
           <div className="grid items-start gap-6 md:grid-cols-[1.6fr_1fr]">
             <RetroCard accent="white" hover={false}>
               <p className="font-body text-base leading-relaxed text-ink-light md:text-lg">
-                I started with PHP and Laravel, moved into React and Next.js,
-                and now build full-stack products with NestJS and PostgreSQL. I
-                care about clear architecture, type safety, and interfaces that
-                make complex workflows feel simple.
+                I started as a junior developer at Host Myanmar, working on HR
+                and delivery systems with PHP and Laravel. Since then I&rsquo;ve
+                worked across the stack, shipping full-stack products and
+                learning how the pieces fit together.
               </p>
             </RetroCard>
 
             <div className="space-y-4">
               <RetroCard accent="blue" hover={false}>
                 <p className="font-body text-sm leading-relaxed text-ink-light">
-                  Currently exploring RAG, MCP, and AI-assisted development, and
-                  studying machine learning through the University of Tokyo&rsquo;s
-                  GCI program.
+                  These days I focus on full-stack delivery, AI integrations,
+                  and CI/CD. I care about clean architecture, clear context, and
+                  agentic workflows that keep a codebase maintainable as it
+                  grows.
                 </p>
               </RetroCard>
 
