@@ -42,17 +42,33 @@ export default function AboutPage() {
             <h2 className="mb-3 font-display text-2xl">The path here</h2>
             <div className="space-y-3 font-body text-base leading-relaxed text-ink-light">
               <p>
-                I started as a junior developer at Host Myanmar, building HR,
-                invoicing, and delivery-management modules with PHP and Laravel.
-                That work taught me how much of software is really about
-                understanding a workflow before choosing a framework.
+                I started at Host Myanmar as a junior developer, working from
+                database design through implementation. I built HR, invoicing,
+                delivery-management, ERP, accounting, and LMS features with PHP
+                and Laravel. That work taught me how much of software is really
+                about understanding a workflow before choosing a framework.
               </p>
               <p>
-                Since then I&rsquo;ve worked across the stack at G-Next and PG
-                Myanmar, shipping full-stack products and learning how the
-                pieces fit together. I care about the whole slice: the data
-                model, the API boundary, and the interface that ties it
-                together.
+                At G-Next, I moved into React and Next.js while supporting
+                NestJS backend work on a hybrid e-commerce and social platform.
+                I shipped production features, translated Figma flows into
+                responsive interfaces, and refactored shared components as the
+                product grew.
+              </p>
+              <p>
+                At PG Myanmar, I worked on HRMS and marketing products with
+                React, Next.js, Zustand, Redux Toolkit, and TanStack Query. I
+                integrated REST APIs and shipped responsive interfaces alongside
+                designers.
+              </p>
+              <p>
+                Outside full-time roles, I&rsquo;ve also taken on freelance
+                projects. That work meant handling the planning, build, and
+                delivery directly with the client.
+              </p>
+              <p>
+                I care about the whole slice: the data model, the API boundary,
+                and the interface that ties it together.
               </p>
             </div>
           </div>
@@ -61,33 +77,41 @@ export default function AboutPage() {
             <h2 className="mb-3 font-display text-2xl">Currently</h2>
             <p className="font-body text-base leading-relaxed text-ink-light">
               I focus on full-stack delivery, AI integrations, and CI/CD. I care
-              about clean architecture, clear context, and setting up agent
-              rules and workflows that keep a codebase maintainable as it grows.
-              I&rsquo;m also studying machine learning through the University of
+              about clean architecture, context engineering, and building agent
+              workflows that keep a codebase maintainable as it grows. I&rsquo;m
+              also studying machine learning through the University of
               Tokyo&rsquo;s GCI program.
             </p>
           </div>
 
           <div>
             <h2 className="mb-3 font-display text-2xl">How I work</h2>
-            <ul className="list-disc space-y-2 pl-5 font-body text-base leading-relaxed text-ink-light">
+            <ol className="list-decimal space-y-2 pl-5 font-body text-base leading-relaxed text-ink-light">
               <li>
-                Start with the data model and the failure cases, then build the
-                interface around them.
+                Discuss the problem with an agent, challenge assumptions, and
+                write the plan.
               </li>
               <li>
-                Keep boundaries explicit: typed API contracts, validated input,
-                and tenant or role checks in one place.
+                Choose the stack and document the architecture, decisions, and
+                conventions.
               </li>
               <li>
-                Prefer the simplest implementation that the team can still
-                understand six months later.
+                Design the project structure, database schema, and migration
+                system.
               </li>
               <li>
-                Set up agent rules, context, and workflows so the codebase stays
-                understandable as it grows.
+                Set coding standards, agent rules, and context management.
               </li>
-            </ul>
+              <li>
+                Build the agent workflow: tool boundaries, review loops, and
+                task handoffs.
+              </li>
+              <li>Add CI/CD and deployment from the start.</li>
+            </ol>
+            <p className="mt-3 font-body text-base leading-relaxed text-ink-light">
+              The goal is a codebase that another person, or another agent, can
+              pick up without guessing.
+            </p>
           </div>
 
           <div className="flex flex-wrap gap-3">
@@ -112,7 +136,7 @@ export default function AboutPage() {
             <p className="font-body text-[10px] font-bold uppercase tracking-widest text-ink-light">
               Experience
             </p>
-            <p className="mt-1 font-display text-lg">3 years</p>
+            <p className="mt-1 font-display text-lg">3+ years</p>
             <p className="mt-1 font-body text-sm text-ink-light">
               Frontend, backend, and full-stack product work.
             </p>

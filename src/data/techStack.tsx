@@ -27,6 +27,7 @@ import {
   SiLangchain,
 } from 'react-icons/si';
 import {
+  Braces,
   Cloud,
   Code2,
   Database,
@@ -94,6 +95,10 @@ export const techCategories: TechCategory[] = [
       {
         name: 'Agentic workflows',
         icon: <Workflow size={14} strokeWidth={2.5} />,
+      },
+      {
+        name: 'Context engineering',
+        icon: <Braces size={14} strokeWidth={2.5} />,
       },
     ],
   },

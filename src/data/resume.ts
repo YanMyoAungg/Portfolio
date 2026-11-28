@@ -30,7 +30,7 @@ export const resume = {
     portfolio: 'https://yanmyoaung.vercel.app',
   },
   summary:
-    'Full Stack Developer with 3 years of experience building production web applications and backend systems. Strong in JavaScript/TypeScript and PHP ecosystems, particularly React, Next.js, Node.js, NestJS, and Laravel. Comfortable owning features end to end, from database design and APIs to responsive interfaces. Currently focused on AI-integrated development with RAG, MCP, and agentic workflows.',
+    'Full Stack Developer with 3+ years of experience building production web applications and backend systems. Strong in JavaScript/TypeScript and PHP ecosystems, particularly React, Next.js, Node.js, NestJS, and Laravel. Comfortable owning features end to end, from database design and APIs to responsive interfaces. Currently focused on AI-integrated development with RAG, MCP, and agentic workflows.',
   experience: [
     {
       company: 'PG Myanmar',
@@ -130,7 +130,13 @@ export const resume = {
     },
     {
       label: 'AI',
-      items: ['RAG', 'MCP', 'LangChain.js', 'Agentic workflows'],
+      items: [
+        'RAG',
+        'MCP',
+        'LangChain.js',
+        'Agentic workflows',
+        'Context engineering',
+      ],
     },
   ],
   education: [

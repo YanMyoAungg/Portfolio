@@ -32,9 +32,9 @@ export default function AboutPreview() {
               <RetroCard accent="blue" hover={false}>
                 <p className="font-body text-sm leading-relaxed text-ink-light">
                   These days I focus on full-stack delivery, AI integrations,
-                  and CI/CD. I care about clean architecture, clear context, and
-                  agentic workflows that keep a codebase maintainable as it
-                  grows.
+                  and CI/CD. I care about clean architecture, context
+                  engineering, and agentic workflows that keep a codebase
+                  maintainable as it grows.
                 </p>
               </RetroCard>
 
