@@ -36,7 +36,7 @@ test('projects index lists every project', async ({ page }) => {
   );
 
   await expect(
-    page.getByText(/This archive includes only work I have permission to share/)
+    page.getByText(/This archive includes only the work I can share publicly/)
   ).toBeVisible();
 });
 

@@ -24,9 +24,8 @@ export default function ProjectsPage() {
 
       <div className="mb-8 border-2 border-ink bg-white p-4 shadow-brutal-sm">
         <p className="font-body text-sm leading-relaxed text-ink-light">
-          This archive includes only work I have permission to share. Some
-          freelance and professional projects are omitted, and many side
-          projects stay unpublished. More experiments and side quests are on{' '}
+          This archive includes only the work I can share publicly. More
+          experiments and side quests are on{' '}
           <a
             href={githubUrl}
             target="_blank"

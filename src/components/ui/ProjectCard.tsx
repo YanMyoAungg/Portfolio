@@ -36,7 +36,7 @@ export default function ProjectCard({ project }: { project: ProjectSummary }) {
         ))}
       </div>
 
-      <div className="mt-auto flex flex-wrap items-center gap-x-4 gap-y-2">
+      <div className="mt-auto">
         <RetroButton
           variant="outline"
           size="sm"
@@ -44,28 +44,6 @@ export default function ProjectCard({ project }: { project: ProjectSummary }) {
         >
           View project →
         </RetroButton>
-
-        {project.liveUrl && (
-          <a
-            href={project.liveUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-body text-xs font-bold text-ink underline decoration-2 underline-offset-4 hover:text-coral-dark"
-          >
-            Live site
-          </a>
-        )}
-
-        {project.githubUrl && (
-          <a
-            href={project.githubUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-body text-xs font-bold text-ink underline decoration-2 underline-offset-4 hover:text-coral-dark"
-          >
-            GitHub
-          </a>
-        )}
       </div>
     </RetroCard>
   );
