@@ -166,7 +166,8 @@
   z-index: 0;
 }
 
-.paper-texture > * {
+.paper-texture > main,
+.paper-texture > footer {
   position: relative;
   z-index: 1;
 }
