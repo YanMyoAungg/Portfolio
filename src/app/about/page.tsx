@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import PageHeader from "@/components/ui/PageHeader";
 import RetroButton from "@/components/ui/RetroButton";
 import { resume } from "@/data/resume";
 import { certificates } from "@/data/certificates";
@@ -97,9 +96,9 @@ export default function AboutPage() {
       <div className="border-b-2 border-ink pb-6">
         <div className="flex flex-col gap-4 md:flex-row md:items-start md:justify-between">
           <div>
-            <p className="font-display text-4xl leading-tight md:text-5xl">
+            <h1 className="font-display text-4xl leading-tight md:text-5xl">
               {resume.name}
-            </p>
+            </h1>
             <p className="mt-2 font-body text-sm font-bold text-coral-dark">
               {resume.title}
             </p>
@@ -133,15 +132,12 @@ export default function AboutPage() {
       </div>
 
       <div className="mt-8">
-        <PageHeader label="About" title="Who I am" />
+        <h2 className="mb-3 font-display text-2xl">Who I am</h2>
 
-        <div className="mt-6 grid gap-6 md:grid-cols-[1.4fr_1fr]">
-          <p className="font-body text-lg leading-relaxed text-ink">
-            {opening[0]}
-          </p>
-          <p className="font-body text-sm leading-relaxed text-ink-light">
-            {opening[1]}
-          </p>
+        <div className="max-w-3xl space-y-3 font-body text-base leading-relaxed text-ink-light">
+          {opening.map((paragraph) => (
+            <p key={paragraph}>{paragraph}</p>
+          ))}
         </div>
 
         <div className="mt-10 border-t-3 border-ink pt-6">

@@ -116,7 +116,8 @@ test('unknown blog post returns 404', async ({ page }) => {
 
 test('about and resume pages render', async ({ page, request }) => {
   await page.goto('/about');
-  await expect(page.locator('h1')).toContainText('Who I am');
+  await expect(page.locator('h1')).toHaveText('Yan Myo Aung');
+  await expect(page.getByRole('heading', { name: 'Who I am' })).toBeVisible();
 
   await page.goto('/resume');
   await expect(page).toHaveTitle('Resume | Yan Myo Aung');
