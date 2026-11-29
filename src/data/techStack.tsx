@@ -2,6 +2,7 @@ import type { ReactNode } from 'react';
 import {
   SiReact,
   SiNextdotjs,
+  SiAngular,
   SiTypescript,
   SiJavascript,
   SiPhp,
@@ -12,6 +13,7 @@ import {
   SiExpress,
   SiTailwindcss,
   SiTanstack,
+  SiRedux,
   SiZod,
   SiPostgresql,
   SiMysql,
@@ -60,6 +62,7 @@ export const techCategories: TechCategory[] = [
     items: [
       { name: 'React', icon: <SiReact size={14} /> },
       { name: 'Next.js', icon: <SiNextdotjs size={14} /> },
+      { name: 'Angular', icon: <SiAngular size={14} /> },
       { name: 'Node.js', icon: <SiNodedotjs size={14} /> },
       { name: 'NestJS', icon: <SiNestjs size={14} /> },
       { name: 'Express.js', icon: <SiExpress size={14} /> },
@@ -67,6 +70,7 @@ export const techCategories: TechCategory[] = [
       { name: 'Tailwind CSS', icon: <SiTailwindcss size={14} /> },
       { name: 'TanStack Query', icon: <SiTanstack size={14} /> },
       { name: 'Zustand', icon: <Code2 size={14} strokeWidth={2.5} /> },
+      { name: 'Redux Toolkit', icon: <SiRedux size={14} /> },
       { name: 'Zod', icon: <SiZod size={14} /> },
     ],
   },
