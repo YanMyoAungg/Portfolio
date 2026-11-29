@@ -1,8 +1,8 @@
-import type { Metadata } from 'next';
-import PageHeader from '@/components/ui/PageHeader';
-import RetroButton from '@/components/ui/RetroButton';
-import { resume } from '@/data/resume';
-import { certificates } from '@/data/certificates';
+import type { Metadata } from "next";
+import PageHeader from "@/components/ui/PageHeader";
+import RetroButton from "@/components/ui/RetroButton";
+import { resume } from "@/data/resume";
+import { certificates } from "@/data/certificates";
 
 type CareerMilestone = {
   period: string;
@@ -14,85 +14,81 @@ type CareerMilestone = {
 };
 
 const intro =
-  'I’m a self-taught software developer driven by curiosity and the satisfaction of solving difficult problems.';
+  "I’m a self-taught software developer driven by curiosity and the satisfaction of solving difficult problems.";
 
 const opening = [
-  'I learn by building, usually by picking something I don’t fully understand and staying with it until it makes sense. The best part is that moment when a problem that made no sense finally clicks. I get bored when the work becomes predictable, so I keep looking for problems that push me to learn something new.',
-  'AI is what I’m exploring most right now, but it isn’t the whole story. I’m interested in how a product moves from a business problem to a data model, an API, an interface, and the deployment and maintenance that follow. I like being involved in the whole thing, not just one slice.',
+  "I learn by building, usually by picking something I don’t fully understand and staying with it until it makes sense. The best part is that moment when a problem that made no sense finally clicks. I get bored when the work becomes predictable, so I keep looking for problems that push me to learn something new.",
+  "AI is what I’m exploring most right now, but it isn’t the whole story. I’m interested in how a product moves from a business problem to a data model, an API, an interface, and the deployment and maintenance that follow. I like being involved in the whole thing, not just one slice.",
 ];
 
 const careerMilestones: CareerMilestone[] = [
   {
-    period: '2023 – 2024',
-    company: 'Host Myanmar',
-    role: 'Junior Developer',
-    work:
-      'I worked from database design through implementation on HR, invoicing, delivery-management, ERP, accounting, and LMS features. Most of the job was understanding how a process actually ran before turning it into software.',
-    stack: 'PHP, Laravel, MySQL',
+    period: "2023 – 2024",
+    company: "Host Myanmar",
+    role: "Junior Developer",
+    work: "I worked from database design through implementation on HR, invoicing, delivery-management, ERP, accounting, and LMS features. Most of the job was understanding how a process actually ran before turning it into software.",
+    stack: "PHP, Laravel, MySQL",
     gained:
-      'Software became a responsibility, not just a task. I learned to talk to customers, question requirements, and understand the problem before writing code.',
+      "Software became a responsibility, not just a task. I learned to talk to customers, question requirements, and understand the problem before writing code.",
   },
   {
-    period: '2024 – 2026',
-    company: 'G-Next',
-    role: 'React / Next.js Developer',
-    work:
-      'I moved into React and Next.js, with some NestJS on the backend, on a hybrid e-commerce and social platform. I turned Figma flows into responsive interfaces, shipped production features, and refactored shared components as the product changed.',
-    stack: 'React, Next.js, NestJS, TypeScript',
+    period: "2024 – 2026",
+    company: "G-Next",
+    role: "React / Next.js Developer",
+    work: "I moved into React and Next.js, with some NestJS on the backend, on a hybrid e-commerce and social platform. I turned Figma flows into responsive interfaces, shipped production features, and refactored shared components as the product changed.",
+    stack: "React, Next.js, NestJS, TypeScript",
     gained:
-      'I learned that getting something to work is only half the job. I started caring about maintainable code, clearer boundaries, and explaining my thinking to colleagues from different cultures and professional backgrounds.',
+      "I learned that getting something to work is only half the job. I started caring about maintainable code, clearer boundaries, and explaining my thinking to colleagues from different cultures and professional backgrounds.",
   },
   {
-    period: '2026',
-    company: 'PG Myanmar',
-    role: 'Frontend Developer',
-    work:
-      'I worked on HRMS and marketing products, integrating REST APIs and working closely with designers to get the interface right.',
-    stack: 'React, Next.js, Zustand, Redux Toolkit, TanStack Query',
+    period: "2026",
+    company: "PG Myanmar",
+    role: "Frontend Developer",
+    work: "I worked on HRMS and marketing products, integrating REST APIs and working closely with designers to get the interface right.",
+    stack: "React, Next.js, Zustand, Redux Toolkit, TanStack Query",
     gained:
-      'The work became less about code and more about people. I learned to listen, share my perspective without forcing it, and support teammates beyond the ticket. That changed how I measure a good engineer.',
+      "The work became less about code and more about people. I learned to listen, share my perspective without forcing it, and support teammates beyond the ticket. That changed how I measure a good engineer.",
   },
   {
-    period: 'Ongoing',
-    company: 'Freelance',
-    role: 'Independent',
-    work:
-      'I take on projects where I handle the planning, build, and delivery directly with the client.',
+    period: "Ongoing",
+    company: "Freelance",
+    role: "Independent",
+    work: "I take on projects where I handle the planning, build, and delivery directly with the client.",
     gained:
-      'Ownership. Without a team around me, I had to get comfortable with ambiguity, make decisions with incomplete information, and be accountable for the whole outcome.',
+      "Ownership. Without a team around me, I had to get comfortable with ambiguity, make decisions with incomplete information, and be accountable for the whole outcome.",
   },
 ];
 
 const now = [
-  'I’m focused on full-stack development, AI integrations, and improving how I build and deliver software. AI has also changed how I learn, helping me explore unfamiliar technologies and get hands-on much faster without skipping the fundamentals.',
-  'My interest in AI goes beyond application-level integrations. I want to understand how it actually works under the hood, which led me to explore machine learning. I was selected for the University of Tokyo’s GCI program, where I’m now building that foundation.',
+  "I’m focused on full-stack development, AI integrations, and improving how I build and deliver software. AI has also changed how I learn, helping me explore unfamiliar technologies and get hands-on much faster without skipping the fundamentals.",
+  "My interest in AI goes beyond application-level integrations. I want to understand how it actually works under the hood, which led me to explore machine learning. I was selected for the University of Tokyo’s GCI program, where I’m now building that foundation.",
 ];
 
 const howIWork = [
-  'I like to understand the problem before jumping into solutions. I question assumptions, explore different approaches, and experiment before settling on a direction.',
-  'I’m not afraid of unfamiliar technologies, but I don’t believe in adopting something just because it’s new or popular. I prefer understanding the trade-offs and choosing what actually makes sense for the problem.',
-  'I value simplicity, maintainability, and thoughtful engineering. AI coding tools are now part of my workflow, helping me explore ideas and move faster, but I still believe the responsibility for decisions and the quality of the final result belongs to me.',
-  'For me, good software isn’t just about getting something to work. It’s about understanding why it works and making sure it continues to work well.',
+  "I like to understand the problem before jumping into solutions. I question assumptions, explore different approaches, and experiment before settling on a direction.",
+  "I’m not afraid of unfamiliar technologies, but I don’t believe in adopting something just because it’s new or popular. I prefer understanding the trade-offs and choosing what actually makes sense for the problem.",
+  "I value simplicity, maintainability, and thoughtful engineering. AI coding tools are now part of my workflow, helping me explore ideas and move faster, but I still believe the responsibility for decisions and the quality of the final result belongs to me.",
+  "For me, good software isn’t just about getting something to work. It’s about understanding why it works and making sure it continues to work well.",
 ];
 
 const facts = [
-  { label: 'Based in', value: resume.location },
-  { label: 'Experience', value: '3+ years' },
+  { label: "Location", value: resume.location },
+  { label: "Experience", value: "3+ years" },
   {
-    label: 'Focus',
-    value: 'Full-stack delivery, AI integrations, and CI/CD.',
+    label: "Focus",
+    value: "Full-stack development, AI integrations, and CI/CD.",
   },
   {
-    label: 'Education',
-    value: 'NCC Education L4/L5 Computing',
+    label: "Education",
+    value: "NCC Education L4/L5 Computing",
   },
 ];
 
 export const metadata: Metadata = {
-  title: 'About',
+  title: "About",
   description:
-    'Yan Myo Aung is a self-taught full-stack developer in Yangon, Myanmar, interested in hard problems, AI integrations, and the whole product lifecycle.',
-  alternates: { canonical: '/about' },
+    "Yan Myo Aung is a self-taught full-stack developer in Yangon, Myanmar, interested in hard problems, AI integrations, and the whole product lifecycle.",
+  alternates: { canonical: "/about" },
 };
 
 export default function AboutPage() {

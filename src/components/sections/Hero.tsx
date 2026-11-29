@@ -76,7 +76,7 @@ export default function Hero() {
               <Compass size={22} strokeWidth={2.5} aria-hidden="true" />
             </div>
             <div className="font-display text-sm leading-tight text-ink">
-              Always Exploring
+              Always Improving
             </div>
             <div className="mt-1 font-body text-[10px] font-bold uppercase leading-tight tracking-wide text-ink-light">
               New tech &amp; ideas
