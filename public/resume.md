@@ -47,7 +47,7 @@ Sep 2023 – Apr 2024
 - Maintained NGO-facing applications and built responsive company portfolio templates with HTML, PHP, CSS, and Bootstrap.
 - Worked directly with customers to map real business workflows into software requirements.
 
-### Freelance Developer — Independent
+### Freelance Developer
 
 Aug 2026 – Present
 

@@ -34,7 +34,7 @@ export const resume = {
   experience: [
     {
       company: 'Freelance',
-      role: 'Independent',
+      role: 'Developer',
       period: 'August 2026 – Present',
       bullets: [
         'Plan, build, and deliver client web projects end to end, from scoping through implementation to handover.',
