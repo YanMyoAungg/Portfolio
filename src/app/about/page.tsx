@@ -37,7 +37,7 @@ const careerMilestones: CareerMilestone[] = [
     period: "2024 – 2026",
     company: "G-Next",
     role: "React / Next.js Developer",
-    work: "I moved into React and Next.js, with some NestJS on the backend, on a hybrid e-commerce and social platform. I turned Figma flows into responsive interfaces, shipped production features, and refactored shared components as the product changed.",
+    work: "I moved into React and Next.js, with some NestJS and React Native work, on a hybrid e-commerce and social platform. I turned Figma flows into responsive interfaces, shipped production features, and refactored shared components as the product changed.",
     stack: ["React", "Next.js", "React Native", "NestJS", "TypeScript"],
     gained:
       "I learned that getting something to work is only half the job. I started caring about maintainable code, clearer boundaries, and explaining my thinking to colleagues from different cultures and professional backgrounds.",
