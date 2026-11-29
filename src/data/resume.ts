@@ -21,7 +21,7 @@ export type ResumeEducation = {
 export const resume = {
   name: 'Yan Myo Aung',
   title: 'Full Stack Developer',
-  location: 'Yangon, Myanmar',
+  location: 'Mayangone, Yangon, Myanmar',
   email: 'yanmyoaung.dev@gmail.com',
   phone: '+95 9 963 530 189',
   links: {

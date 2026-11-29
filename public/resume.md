@@ -2,7 +2,7 @@
 
 **Full Stack Developer**
 
-Yangon, Myanmar | yanmyoaung.dev@gmail.com | +95 9 963 530 189
+Mayangone, Yangon, Myanmar | yanmyoaung.dev@gmail.com | +95 9 963 530 189
 [Portfolio](https://yanmyoaung.vercel.app) | [GitHub](https://github.com/YanMyoAungg) | [LinkedIn](https://www.linkedin.com/in/yan-myo-aung-3111b830a/)
 
 ## Profile
