@@ -3,7 +3,7 @@
 **Full Stack Developer | React, Next.js, NestJS, Laravel**
 
 Yangon, Myanmar | yanmyoaung.dev@gmail.com | +95 9 963 530 189
-[yanmyoaung.vercel.app](https://yanmyoaung.vercel.app) | [github.com/YanMyoAungg](https://github.com/YanMyoAungg) | [linkedin.com/in/yan-myo-aung-3111b830a](https://www.linkedin.com/in/yan-myo-aung-3111b830a/)
+[Portfolio](https://yanmyoaung.vercel.app) | [GitHub](https://github.com/YanMyoAungg) | [LinkedIn](https://www.linkedin.com/in/yan-myo-aung-3111b830a/)
 
 ## Profile
 
@@ -13,16 +13,16 @@ Full-stack developer with 3+ years of professional experience building business 
 
 - **Languages:** TypeScript, JavaScript, PHP, Python, Go, SQL
 - **Frontend:** React, Next.js, Angular, Tailwind CSS, TanStack Query, Redux Toolkit, Zustand
-- **Backend:** Node.js, NestJS, Express.js, Laravel, Livewire, REST APIs
+- **Backend:** Node.js, NestJS, Express.js, Laravel, Livewire
 - **Data:** PostgreSQL, MySQL, SQLite, MongoDB, Drizzle ORM, Prisma
-- **Infrastructure:** Docker, Git, GitHub Actions, CI/CD, AWS, DigitalOcean, Neon Postgres, Render, Vercel, Cloudflare
+- **Infrastructure:** Docker, Git, GitHub Actions, CI/CD, AWS, DigitalOcean, Render, Vercel, Cloudflare
 - **AI:** RAG, LangChain.js, MCP, LLM orchestration, AI integrations
 
 ## Professional Experience
 
 ### PG Myanmar — Frontend Developer
 
-Yangon, Myanmar | Feb 2026 – Jul 2026
+Feb 2026 – Jul 2026
 
 - Built HRMS and marketing features in React and Next.js, with Zustand, Redux Toolkit, and TanStack Query managing client and server state.
 - Integrated REST APIs across product modules and translated Figma flows into responsive interfaces.
@@ -30,7 +30,7 @@ Yangon, Myanmar | Feb 2026 – Jul 2026
 
 ### G-Next Myanmar — React / Next.js Developer
 
-Yangon, Myanmar | May 2024 – Jan 2026
+May 2024 – Jan 2026
 
 - Joined as a PHP developer and transitioned into React and Next.js development as platform requirements shifted, continuing to contribute across both stacks.
 - Built social features for a hybrid e-commerce and social platform, including newsfeeds, infinite scrolling, and scroll restoration.
@@ -40,7 +40,7 @@ Yangon, Myanmar | May 2024 – Jan 2026
 
 ### Host Myanmar — Junior Developer
 
-Yangon, Myanmar | Sep 2023 – Apr 2024
+Sep 2023 – Apr 2024
 
 - Built salary, attendance, and invoicing modules for a Laravel HR platform, including database design and CSV/PDF import-export.
 - Delivered delivery-management features with Filament and Livewire, plus PDF invoice export, and contributed to ERP, accounting, and LMS modules.
@@ -56,15 +56,15 @@ Aug 2026 – Present
 
 ## Featured Projects
 
-### Journey Edu | journey-edu.com
+### Journey Edu | [journey-edu.com](https://journey-edu.com)
 
 Multi-tenant learning management system where each school works inside an isolated tenant, covering courses, classes, enrollments, content assets, announcements, schedules, role-based access, and subscription billing. Built with Next.js, NestJS, PostgreSQL, Drizzle ORM, and Cloudflare R2, deployed with Docker on AWS Lightsail with the frontend on Vercel. Worked across the frontend, API, and asset storage.
 
-### Shay Saung | shay-saung.com
+### Shay Saung | [shay-saung.com](https://www.shay-saung.com)
 
 Multi-tenant, multi-branch restaurant platform with QR table ordering, digital menus, bill viewing, reports, inventory, and staff roles. QR orders notify the restaurant side in real time over NestJS server events, so incoming orders appear as they are placed. Built with Next.js, NestJS, PostgreSQL, and Drizzle ORM.
 
-### RAG Sourcebook | rag-sourcebook-client.vercel.app
+### RAG Sourcebook | [rag-sourcebook-client.vercel.app](https://rag-sourcebook-client.vercel.app)
 
 [github.com/YanMyoAungg/rag-sourcebook-client](https://github.com/YanMyoAungg/rag-sourcebook-client)
 
