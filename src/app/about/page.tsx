@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import RetroButton from "@/components/ui/RetroButton";
+import TechBadge from "@/components/ui/TechBadge";
 import { resume } from "@/data/resume";
 import { certificates } from "@/data/certificates";
 
@@ -8,7 +9,7 @@ type CareerMilestone = {
   company: string;
   role: string;
   work: string;
-  stack?: string;
+  stack?: string[];
   gained: string;
 };
 
@@ -20,13 +21,15 @@ const opening = [
   "AI is what I’m exploring most right now, but it isn’t the whole story. I’m interested in how a product moves from a business problem to a data model, an API, an interface, and the deployment and maintenance that follow. I like being involved in the whole thing, not just one slice.",
 ];
 
+const badgeColors = ["coral", "blue", "yellow", "pink"] as const;
+
 const careerMilestones: CareerMilestone[] = [
   {
     period: "2023 – 2024",
     company: "Host Myanmar",
     role: "Junior Developer",
     work: "I worked from database design through implementation on HR, invoicing, delivery-management, ERP, accounting, and LMS features. Most of the job was understanding how a process actually ran before turning it into software.",
-    stack: "PHP, Laravel, MySQL",
+    stack: ["PHP", "Laravel", "MySQL"],
     gained:
       "Software became a responsibility, not just a task. I learned to talk to customers, question requirements, and understand the problem before writing code.",
   },
@@ -35,7 +38,7 @@ const careerMilestones: CareerMilestone[] = [
     company: "G-Next",
     role: "React / Next.js Developer",
     work: "I moved into React and Next.js, with some NestJS on the backend, on a hybrid e-commerce and social platform. I turned Figma flows into responsive interfaces, shipped production features, and refactored shared components as the product changed.",
-    stack: "React, Next.js, NestJS, TypeScript",
+    stack: ["React", "Next.js", "NestJS", "TypeScript"],
     gained:
       "I learned that getting something to work is only half the job. I started caring about maintainable code, clearer boundaries, and explaining my thinking to colleagues from different cultures and professional backgrounds.",
   },
@@ -44,7 +47,7 @@ const careerMilestones: CareerMilestone[] = [
     company: "PG Myanmar",
     role: "Frontend Developer",
     work: "I worked on HRMS and marketing products, integrating REST APIs and working closely with designers to get the interface right.",
-    stack: "React, Next.js, Zustand, Redux Toolkit, TanStack Query",
+    stack: ["React", "Next.js", "Zustand", "Redux Toolkit", "TanStack Query"],
     gained:
       "The work became less about code and more about people. I learned to listen, share my perspective without forcing it, and support teammates beyond the ticket. That changed how I measure a good engineer.",
   },
@@ -134,7 +137,7 @@ export default function AboutPage() {
       <div className="mt-8">
         <h2 className="mb-3 font-display text-2xl">Who I am</h2>
 
-        <div className="max-w-3xl space-y-3 font-body text-base leading-relaxed text-ink-light">
+        <div className="max-w-3xl space-y-3 font-body text-base leading-relaxed text-ink-light md:hyphens-auto md:text-justify">
           {opening.map((paragraph) => (
             <p key={paragraph}>{paragraph}</p>
           ))}
@@ -159,19 +162,26 @@ export default function AboutPage() {
 
               <div>
                 <h3 className="font-display text-2xl">{milestone.company}</h3>
-                <p className="mt-2 font-body text-sm leading-relaxed text-ink-light">
+                <p className="mt-2 font-body text-sm leading-relaxed text-ink-light md:hyphens-auto md:text-justify">
                   {milestone.work}
                 </p>
                 {milestone.stack && (
-                  <p className="mt-2 font-body text-xs text-ink-light">
-                    {milestone.stack}
-                  </p>
+                  <div className="mt-3 flex flex-wrap gap-1.5">
+                    {milestone.stack.map((tech, index) => (
+                      <TechBadge
+                        key={tech}
+                        name={tech}
+                        color={badgeColors[index % badgeColors.length]}
+                        size="sm"
+                      />
+                    ))}
+                  </div>
                 )}
                 <div className="mt-4 border-l-3 border-coral pl-3">
                   <p className="font-body text-[10px] font-bold uppercase tracking-widest text-ink-light">
                     What I gained
                   </p>
-                  <p className="mt-1 font-body text-sm leading-relaxed text-ink-light">
+                  <p className="mt-1 font-body text-sm leading-relaxed text-ink-light md:hyphens-auto md:text-justify">
                     {milestone.gained}
                   </p>
                 </div>
@@ -215,7 +225,7 @@ export default function AboutPage() {
 
         <div className="mt-10 border-t-2 border-ink pt-8">
           <h2 className="mb-3 font-display text-2xl">Now</h2>
-          <div className="max-w-3xl space-y-3 font-body text-base leading-relaxed text-ink-light">
+          <div className="max-w-3xl space-y-3 font-body text-base leading-relaxed text-ink-light md:hyphens-auto md:text-justify">
             {now.map((paragraph) => (
               <p key={paragraph}>{paragraph}</p>
             ))}
@@ -224,7 +234,7 @@ export default function AboutPage() {
 
         <div className="mt-10 border-t-2 border-ink pt-8">
           <h2 className="mb-3 font-display text-2xl">How I work</h2>
-          <div className="max-w-3xl space-y-3 font-body text-base leading-relaxed text-ink-light">
+          <div className="max-w-3xl space-y-3 font-body text-base leading-relaxed text-ink-light md:hyphens-auto md:text-justify">
             {howIWork.map((paragraph) => (
               <p key={paragraph}>{paragraph}</p>
             ))}
