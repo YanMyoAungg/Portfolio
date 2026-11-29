@@ -14,7 +14,7 @@ type CareerMilestone = {
 };
 
 const intro =
-  'A self-taught developer who learns by building and likes the part where the problem is still messy.';
+  'I’m a self-taught software developer driven by curiosity and the satisfaction of solving difficult problems.';
 
 const opening = [
   'I learn by building, usually by picking something I don’t fully understand and staying with it until it makes sense. The best part is that moment when a problem that made no sense finally clicks. I get bored when the work becomes predictable, so I keep looking for problems that push me to learn something new.',
