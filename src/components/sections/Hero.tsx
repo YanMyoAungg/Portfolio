@@ -37,7 +37,13 @@ export default function Hero() {
             <RetroButton variant="primary" size="lg" href="/projects">
               VIEW MY WORK
             </RetroButton>
-            <RetroButton variant="secondary" size="lg" href="/resume.pdf">
+            <RetroButton
+              variant="secondary"
+              size="lg"
+              href="/resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               DOWNLOAD RESUME
             </RetroButton>
 

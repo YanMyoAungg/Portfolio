@@ -9,8 +9,7 @@
     "lint": "oxlint src",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "test:e2e": "playwright test",
-    "generate:resume": "tsx scripts/generate-resume-pdf.ts"
+    "test:e2e": "playwright test"
   },
   "dependencies": {
     "github-slugger": "^2.0.0",

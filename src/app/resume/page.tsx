@@ -33,7 +33,13 @@ export default function ResumePage() {
         </div>
 
         <div className="print:hidden">
-          <RetroButton variant="primary" size="md" href="/resume.pdf">
+          <RetroButton
+            variant="primary"
+            size="md"
+            href="/resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             Download PDF
           </RetroButton>
         </div>

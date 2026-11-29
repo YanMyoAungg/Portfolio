@@ -58,7 +58,9 @@ export default function RetroButton(props: RetroButtonProps) {
       'href'
     > & { href: string };
 
-    if (href.startsWith('/')) {
+    const isStaticFile = /\.[a-z0-9]+$/i.test(href);
+
+    if (href.startsWith('/') && !isStaticFile) {
       return (
         <Link href={href} className={classes} {...anchorRest}>
           {children}

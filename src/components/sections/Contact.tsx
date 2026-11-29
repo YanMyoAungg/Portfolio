@@ -34,7 +34,13 @@ export default function Contact() {
             >
               Email me →
             </RetroButton>
-            <RetroButton variant="secondary" size="lg" href="/resume.pdf">
+            <RetroButton
+              variant="secondary"
+              size="lg"
+              href="/resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               Download resume
             </RetroButton>
           </div>
