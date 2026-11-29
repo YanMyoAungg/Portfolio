@@ -18,8 +18,8 @@ const intro =
   "I’m a self-taught software developer driven by curiosity and the satisfaction of solving difficult problems.";
 
 const opening = [
-  "I learn by building, usually by picking something I don’t fully understand and staying with it until it makes sense. The best part is that moment when a problem that made no sense finally clicks. I get bored when the work becomes predictable, so I keep looking for problems that push me to learn something new.",
-  "AI is what I’m exploring most right now, but it isn’t the whole story. I’m interested in how a product moves from a business problem to a data model, an API, an interface, and the deployment and maintenance that follow. I like being involved in the whole thing, not just one slice.",
+  "I’m a developer who likes understanding how things work, not just getting them to work. When I come across something unfamiliar, I tend to dig into it, experiment, and keep going until I understand what’s happening beneath the surface.",
+  "I enjoy working across the stack and seeing how the pieces fit together, from shaping a database and building APIs to creating interfaces and getting applications into production. Lately, I’ve been spending more time exploring AI, particularly how it can be integrated into practical applications. But what interests me most is still the process of turning an idea or a real problem into something people can use.",
 ];
 
 const badgeColors = ["coral", "blue", "yellow", "pink"] as const;
