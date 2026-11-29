@@ -36,7 +36,7 @@ export const experience: ExperienceEntry[] = [
     period: 'May 2024 – January 2026',
     description:
       'Built production features for a hybrid e-commerce and social platform using React, Next.js, and NestJS. Worked across frontend architecture, component design, and API integration.',
-    technologies: ['React', 'Next.js', 'NestJS', 'TypeScript', 'REST APIs'],
+    technologies: ['React', 'Next.js', 'React Native', 'NestJS', 'TypeScript', 'REST APIs'],
     accent: 'blue',
   },
   {
