@@ -8,10 +8,10 @@ import Experience from '@/components/sections/Experience';
 import TechStack from '@/components/sections/TechStack';
 import AboutPreview from '@/components/sections/AboutPreview';
 import Contact from '@/components/sections/Contact';
-import { siteDescription, siteName, siteUrl, socialLinks } from '@/lib/site';
+import { pageAlternates, siteDescription, siteName, siteUrl, socialLinks } from '@/lib/site';
 
 export const metadata: Metadata = {
-  alternates: { canonical: '/' },
+  alternates: pageAlternates('/'),
 };
 
 const personJsonLd = {

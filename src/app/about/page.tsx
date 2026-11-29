@@ -3,6 +3,7 @@ import RetroButton from "@/components/ui/RetroButton";
 import TechBadge from "@/components/ui/TechBadge";
 import { resume } from "@/data/resume";
 import { certificates } from "@/data/certificates";
+import { pageAlternates } from '@/lib/site';
 
 type CareerMilestone = {
   period: string;
@@ -90,7 +91,7 @@ export const metadata: Metadata = {
   title: "About",
   description:
     "Yan Myo Aung is a self-taught full-stack developer in Yangon, Myanmar, interested in hard problems, AI integrations, and the whole product lifecycle.",
-  alternates: { canonical: "/about" },
+  alternates: pageAlternates("/about"),
 };
 
 export default function AboutPage() {

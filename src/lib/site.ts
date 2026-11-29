@@ -20,3 +20,12 @@ export const socialLinks = [
   },
   { label: 'Email', href: 'mailto:yanmyoaung.dev@gmail.com' },
 ];
+
+export function pageAlternates(path: string) {
+  return {
+    canonical: path,
+    types: {
+      'application/rss+xml': `${siteUrl}/rss.xml`,
+    },
+  };
+}

@@ -13,7 +13,7 @@ import {
   getPostBySlug,
 } from '@/lib/blog';
 import { extractToc } from '@/lib/toc';
-import { siteName, siteUrl } from '@/lib/site';
+import { pageAlternates, siteName, siteUrl } from '@/lib/site';
 
 type PageProps = {
   params: Promise<{ slug: string }>;
@@ -39,7 +39,7 @@ export async function generateMetadata({
   return {
     title: post.title,
     description: post.description,
-    alternates: { canonical: `/blog/${post.slug}` },
+    alternates: pageAlternates(`/blog/${post.slug}`),
     openGraph: {
       title: post.title,
       description: post.description,

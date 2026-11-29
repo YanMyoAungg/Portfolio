@@ -32,6 +32,11 @@ export const metadata: Metadata = {
     template: `%s | ${siteName}`,
   },
   description: siteDescription,
+  alternates: {
+    types: {
+      'application/rss+xml': `${siteUrl}/rss.xml`,
+    },
+  },
   openGraph: {
     type: 'website',
     siteName,

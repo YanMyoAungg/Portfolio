@@ -2,12 +2,13 @@ import type { Metadata } from 'next';
 import PageHeader from '@/components/ui/PageHeader';
 import PostCard from '@/components/ui/PostCard';
 import { getAllPosts } from '@/lib/blog';
+import { pageAlternates } from '@/lib/site';
 
 export const metadata: Metadata = {
   title: 'Blog',
   description:
     'Notes on multi-tenant architecture, RAG, PostgreSQL, and building production web applications.',
-  alternates: { canonical: '/blog' },
+  alternates: pageAlternates('/blog'),
 };
 
 export default function BlogPage() {

@@ -2,13 +2,13 @@ import type { Metadata } from 'next';
 import PageHeader from '@/components/ui/PageHeader';
 import ProjectCard from '@/components/ui/ProjectCard';
 import { getAllProjects } from '@/lib/projects';
-import { githubUrl } from '@/lib/site';
+import { githubUrl, pageAlternates } from '@/lib/site';
 
 export const metadata: Metadata = {
   title: 'Projects',
   description:
     'Production systems, client work, and independent experiments by Yan Myo Aung.',
-  alternates: { canonical: '/projects' },
+  alternates: pageAlternates('/projects'),
 };
 
 export default function ProjectsPage() {

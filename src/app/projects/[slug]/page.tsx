@@ -13,7 +13,7 @@ import {
   getAllProjects,
   getProjectBySlug,
 } from '@/lib/projects';
-import { siteName, siteUrl } from '@/lib/site';
+import { pageAlternates, siteName, siteUrl } from '@/lib/site';
 
 type PageProps = {
   params: Promise<{ slug: string }>;
@@ -39,7 +39,7 @@ export async function generateMetadata({
   return {
     title: project.title,
     description: project.summary,
-    alternates: { canonical: `/projects/${project.slug}` },
+    alternates: pageAlternates(`/projects/${project.slug}`),
     openGraph: {
       title: project.title,
       description: project.summary,

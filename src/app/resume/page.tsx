@@ -1,12 +1,13 @@
 import type { Metadata } from 'next';
 import RetroButton from '@/components/ui/RetroButton';
 import { resume } from '@/data/resume';
+import { pageAlternates } from '@/lib/site';
 
 export const metadata: Metadata = {
   title: 'Resume',
   description:
     'Resume for Yan Myo Aung, a full-stack developer with 3+ years of experience in React, Next.js, NestJS, PostgreSQL, and Laravel.',
-  alternates: { canonical: '/resume' },
+  alternates: pageAlternates('/resume'),
 };
 
 const linkClass =
