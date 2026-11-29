@@ -18,7 +18,7 @@ export default function FeaturedProjects() {
         <div className="reveal">
           <SectionHeading
             label="Projects"
-            title="Selected work"
+            title="Featured Projects"
             accent="coral"
           />
 
