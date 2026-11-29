@@ -33,6 +33,15 @@ export const resume = {
     'Full Stack Developer with 3+ years of experience building production web applications and backend systems. Strong in JavaScript/TypeScript and PHP ecosystems, particularly React, Next.js, Node.js, NestJS, and Laravel. Comfortable owning features end to end, from database design and APIs to responsive interfaces. Currently focused on AI-integrated development with RAG, MCP, and agentic workflows.',
   experience: [
     {
+      company: 'Freelance',
+      role: 'Independent',
+      period: 'August 2026 – Present',
+      bullets: [
+        'Plan, build, and deliver client web projects end to end, from scoping through implementation to handover.',
+        'Manage client communication, timelines, and delivery without a team.',
+      ],
+    },
+    {
       company: 'PG Myanmar',
       role: 'Frontend Developer',
       period: 'February 2026 – July 2026',
@@ -44,7 +53,7 @@ export const resume = {
     },
     {
       company: 'G-Next Myanmar',
-      role: 'React Developer',
+      role: 'React / Next.js Developer',
       period: 'May 2024 – January 2026',
       bullets: [
         'Joined as a PHP developer and transitioned into React/Next.js development for a hybrid e-commerce and social platform.',
@@ -67,7 +76,7 @@ export const resume = {
   ] satisfies ResumeExperience[],
   projects: [
     {
-      name: 'Journey LMS',
+      name: 'Journey Edu',
       description:
         'Multi-tenant learning management system built with Next.js, NestJS, PostgreSQL, Drizzle ORM, and Cloudflare R2.',
     },
@@ -141,7 +150,7 @@ export const resume = {
   ],
   education: [
     {
-      institution: 'NCC Education (University of Greenwich)',
+      institution: 'NCC Education',
       program: 'Computer Science: Level 4 and Level 5 Diplomas in Computing',
       period: '2024 – 2026',
       details: [

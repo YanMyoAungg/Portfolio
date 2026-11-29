@@ -83,7 +83,7 @@ const facts = [
   },
   {
     label: 'Education',
-    value: 'NCC Education L4/L5 Computing (University of Greenwich)',
+    value: 'NCC Education L4/L5 Computing',
   },
 ];
 

@@ -28,7 +28,7 @@ describe('projects', () => {
   it('returns a project by slug', () => {
     const project = getProjectBySlug('journey-lms');
 
-    expect(project?.title).toBe('Journey LMS');
+    expect(project?.title).toBe('Journey Edu');
     expect(project?.tech).toContain('NestJS');
     expect(project?.content).toContain('## Overview');
   });
