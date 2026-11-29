@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import PageHeader from '@/components/ui/PageHeader';
 import RetroButton from '@/components/ui/RetroButton';
 import { resume } from '@/data/resume';
+import { certificates } from '@/data/certificates';
 
 type CareerMilestone = {
   period: string;
@@ -182,6 +183,39 @@ export default function AboutPage() {
                     {milestone.gained}
                   </p>
                 </div>
+              </div>
+            </article>
+          ))}
+        </div>
+
+        <div className="mt-10 border-t-3 border-ink pt-6">
+          <h2 className="mb-2 font-display text-2xl">Certificates</h2>
+
+          {certificates.map((certificate) => (
+            <article
+              key={certificate.name}
+              className="grid gap-4 border-b-2 border-ink py-6 md:grid-cols-[160px_1fr] md:gap-8"
+            >
+              <div>
+                <p className="font-display text-xl leading-tight text-ink">
+                  {certificate.date}
+                </p>
+                <p className="mt-1 font-body text-[10px] font-bold uppercase tracking-widest text-ink-light">
+                  {certificate.issuer}
+                </p>
+              </div>
+
+              <div>
+                <h3 className="font-display text-2xl">{certificate.name}</h3>
+                <a
+                  href={certificate.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`View ${certificate.name} credential`}
+                  className="mt-3 inline-block font-body text-xs font-bold underline decoration-1 underline-offset-2 transition-colors hover:text-coral-dark"
+                >
+                  View credential →
+                </a>
               </div>
             </article>
           ))}
