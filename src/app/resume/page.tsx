@@ -5,9 +5,16 @@ import { resume } from '@/data/resume';
 export const metadata: Metadata = {
   title: 'Resume',
   description:
-    'Resume for Yan Myo Aung, a full-stack developer with 3 years of experience in React, Next.js, NestJS, PostgreSQL, and Laravel.',
+    'Resume for Yan Myo Aung, a full-stack developer with 3+ years of experience in React, Next.js, NestJS, PostgreSQL, and Laravel.',
   alternates: { canonical: '/resume' },
 };
+
+const linkClass =
+  'underline decoration-1 underline-offset-2 transition-colors hover:text-coral-dark';
+
+function linkLabel(url: string) {
+  return url.replace(/^https?:\/\//, '').replace(/^www\./, '').replace(/\/$/, '');
+}
 
 export default function ResumePage() {
   return (
@@ -24,11 +31,41 @@ export default function ResumePage() {
             {resume.title}
           </p>
           <p className="mt-2 font-body text-sm text-ink-light">
-            {resume.location} · {resume.email} · {resume.phone}
+            {resume.location}
+            {' · '}
+            <a href={`mailto:${resume.email}`} className={linkClass}>
+              {resume.email}
+            </a>
+            {' · '}
+            {resume.phone}
           </p>
-          <p className="mt-1 font-body text-sm text-ink-light">
-            github.com/YanMyoAungg · linkedin.com/in/yan-myo-aung-3111b830a ·
-            yanmyoaung.vercel.app
+          <p className="mt-1 flex flex-wrap items-center gap-x-2 font-body text-sm text-ink-light">
+            <a
+              href={resume.links.portfolio}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={linkClass}
+            >
+              Portfolio
+            </a>
+            <span aria-hidden="true">·</span>
+            <a
+              href={resume.links.github}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={linkClass}
+            >
+              GitHub
+            </a>
+            <span aria-hidden="true">·</span>
+            <a
+              href={resume.links.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={linkClass}
+            >
+              LinkedIn
+            </a>
           </p>
         </div>
 
@@ -40,20 +77,36 @@ export default function ResumePage() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            Download PDF
+            Download Resume
           </RetroButton>
         </div>
       </div>
 
       <section className="mb-8">
-        <h2 className="mb-3 font-display text-xl">Summary</h2>
+        <h2 className="mb-3 font-display text-xl">Profile</h2>
         <p className="font-body text-base leading-relaxed text-ink-light">
           {resume.summary}
         </p>
       </section>
 
       <section className="mb-8">
-        <h2 className="mb-4 font-display text-xl">Experience</h2>
+        <h2 className="mb-3 font-display text-xl">Technical Skills</h2>
+        <dl className="space-y-2">
+          {resume.skills.map((group) => (
+            <div key={group.label} className="grid gap-1 sm:grid-cols-[140px_1fr]">
+              <dt className="font-body text-sm font-bold text-ink">
+                {group.label}
+              </dt>
+              <dd className="font-body text-sm leading-relaxed text-ink-light">
+                {group.items.join(', ')}
+              </dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+
+      <section className="mb-8">
+        <h2 className="mb-4 font-display text-xl">Professional Experience</h2>
         <div className="space-y-6">
           {resume.experience.map((job) => (
             <article key={`${job.company}-${job.period}`}>
@@ -76,48 +129,39 @@ export default function ResumePage() {
       </section>
 
       <section className="mb-8">
-        <h2 className="mb-3 font-display text-xl">Selected projects</h2>
-        <div className="space-y-3">
+        <h2 className="mb-3 font-display text-xl">Featured Projects</h2>
+        <div className="space-y-4">
           {resume.projects.map((project) => (
             <div key={project.name}>
-              <h3 className="font-body text-sm font-bold text-ink">
+              <h3 className="flex flex-wrap items-baseline gap-x-2 font-body text-sm font-bold text-ink">
                 {project.name}
+                {project.link && (
+                  <a
+                    href={project.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={`font-normal ${linkClass}`}
+                  >
+                    {linkLabel(project.link)}
+                  </a>
+                )}
+                {project.source && (
+                  <a
+                    href={project.source}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={`font-normal ${linkClass}`}
+                  >
+                    {linkLabel(project.source)}
+                  </a>
+                )}
               </h3>
               <p className="font-body text-sm leading-relaxed text-ink-light">
                 {project.description}
-                {project.link && (
-                  <>
-                    {' '}
-                    <a
-                      href={project.link}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="underline decoration-1 underline-offset-2"
-                    >
-                      {project.link}
-                    </a>
-                  </>
-                )}
               </p>
             </div>
           ))}
         </div>
-      </section>
-
-      <section className="mb-8">
-        <h2 className="mb-3 font-display text-xl">Skills</h2>
-        <dl className="space-y-2">
-          {resume.skills.map((group) => (
-            <div key={group.label} className="grid gap-1 sm:grid-cols-[140px_1fr]">
-              <dt className="font-body text-sm font-bold text-ink">
-                {group.label}
-              </dt>
-              <dd className="font-body text-sm leading-relaxed text-ink-light">
-                {group.items.join(', ')}
-              </dd>
-            </div>
-          ))}
-        </dl>
       </section>
 
       <section className="mb-8">
@@ -136,13 +180,6 @@ export default function ResumePage() {
               <p className="font-body text-sm text-ink-light">
                 {education.program}
               </p>
-              {education.details && (
-                <ul className="mt-1 list-disc space-y-0.5 pl-5 font-body text-sm text-ink-light">
-                  {education.details.map((detail) => (
-                    <li key={detail}>{detail}</li>
-                  ))}
-                </ul>
-              )}
             </div>
           ))}
         </div>

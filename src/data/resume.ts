@@ -9,13 +9,13 @@ export type ResumeProject = {
   name: string;
   description: string;
   link?: string;
+  source?: string;
 };
 
 export type ResumeEducation = {
   institution: string;
   program: string;
   period: string;
-  details?: string[];
 };
 
 export const resume = {
@@ -30,7 +30,7 @@ export const resume = {
     portfolio: 'https://yanmyoaung.vercel.app',
   },
   summary:
-    'Full Stack Developer with 3+ years of experience building production web applications and backend systems. Strong in JavaScript/TypeScript and PHP ecosystems, particularly React, Next.js, Node.js, NestJS, and Laravel. Comfortable owning features end to end, from database design and APIs to responsive interfaces. Currently focused on AI-integrated development with RAG, MCP, and agentic workflows.',
+    'Full-stack developer with 3+ years of professional experience building business software across HRMS, ERP, LMS, e-commerce, and multi-tenant SaaS. Works primarily in TypeScript with React, Next.js, and NestJS, with earlier production experience in PHP and Laravel, owning features from database schema and APIs through to responsive interfaces and deployment. Currently focused on multi-tenant architecture, AI integrations, and retrieval-based applications.',
   experience: [
     {
       company: 'Freelance',
@@ -46,9 +46,9 @@ export const resume = {
       role: 'Frontend Developer',
       period: 'February 2026 – July 2026',
       bullets: [
-        'Built and maintained HRMS and marketing features with React, Next.js, Zustand, Redux Toolkit, and TanStack Query.',
-        'Translated Figma flows into responsive, accessible interfaces and integrated REST APIs across product modules.',
-        'Contributed to two product lines: an HRMS platform and a marketing site.',
+        'Built HRMS and marketing features in React and Next.js, with Zustand, Redux Toolkit, and TanStack Query managing client and server state.',
+        'Integrated REST APIs across product modules and translated Figma flows into responsive interfaces.',
+        'Worked directly with designers and backend developers to ship features across two product lines.',
       ],
     },
     {
@@ -56,10 +56,11 @@ export const resume = {
       role: 'React / Next.js Developer',
       period: 'May 2024 – January 2026',
       bullets: [
-        'Joined as a PHP developer and transitioned into React/Next.js development for a hybrid e-commerce and social platform.',
-        'Built frontend features with React and Next.js, and backend services with NestJS.',
-        'Translated Figma wireframes into responsive UI components and integrated REST APIs.',
-        'Refactored shared components and improved frontend performance.',
+        'Joined as a PHP developer and transitioned into React and Next.js development as platform requirements shifted, continuing to contribute across both stacks.',
+        'Built social features for a hybrid e-commerce and social platform, including newsfeeds, infinite scrolling, and scroll restoration.',
+        'Developed NestJS APIs for real-time notifications and user blocking/unblocking.',
+        'Converted Figma designs into responsive interfaces and refactored shared components to improve frontend performance.',
+        'Collaborated with designers, backend engineers, and colleagues from different cultural and professional backgrounds.',
       ],
     },
     {
@@ -68,9 +69,9 @@ export const resume = {
       period: 'September 2023 – April 2024',
       bullets: [
         'Built salary, attendance, and invoicing modules for a Laravel HR platform, including database design and CSV/PDF import-export.',
-        'Learned Filament and Livewire on the job and delivered delivery-management modules plus PDF invoice export.',
-        'Maintained NGO-facing applications, shipping enhancements and bug fixes without disrupting existing workflows.',
-        'Built responsive company portfolio templates with HTML, PHP, CSS, and Bootstrap.',
+        'Delivered delivery-management features with Filament and Livewire, plus PDF invoice export, and contributed to ERP, accounting, and LMS modules.',
+        'Maintained NGO-facing applications and built responsive company portfolio templates with HTML, PHP, CSS, and Bootstrap.',
+        'Worked directly with customers to map real business workflows into software requirements.',
       ],
     },
   ] satisfies ResumeExperience[],
@@ -78,85 +79,85 @@ export const resume = {
     {
       name: 'Journey Edu',
       description:
-        'Multi-tenant learning management system built with Next.js, NestJS, PostgreSQL, Drizzle ORM, and Cloudflare R2.',
-    },
-    {
-      name: 'RAG Sourcebook',
-      description:
-        'Document Q&A app with local embeddings, pgvector retrieval, source-grounded answers, and MCP tools.',
-      link: 'https://rag-sourcebook-client.vercel.app/',
+        'Multi-tenant learning management system where each school works inside an isolated tenant, covering courses, classes, enrollments, content assets, announcements, schedules, role-based access, and subscription billing. Built with Next.js, NestJS, PostgreSQL, Drizzle ORM, and Cloudflare R2, deployed with Docker on AWS Lightsail with the frontend on Vercel. Worked across the frontend, API, and asset storage.',
+      link: 'https://journey-edu.com/',
     },
     {
       name: 'Shay Saung',
       description:
-        'QR ordering and restaurant management platform covering menus, tables, bills, branches, inventory, reports, and staff roles.',
+        'Multi-tenant, multi-branch restaurant platform with QR table ordering, digital menus, bill viewing, reports, inventory, and staff roles. QR orders notify the restaurant side in real time over NestJS server events, so incoming orders appear as they are placed. Built with Next.js, NestJS, PostgreSQL, and Drizzle ORM.',
       link: 'https://www.shay-saung.com/',
+    },
+    {
+      name: 'RAG Sourcebook',
+      description:
+        'Document Q&A application that splits .txt and .md files into overlapping chunks, embeds them locally with MiniLM, and retrieves passages from PostgreSQL using pgvector cosine similarity. Answers are generated only from the retrieved context, and the app abstains when nothing passes the relevance threshold. Hono API on Node, LangChain.js, an MCP endpoint, and a React client.',
+      link: 'https://rag-sourcebook-client.vercel.app/',
+      source: 'https://github.com/YanMyoAungg/rag-sourcebook-client',
     },
   ] satisfies ResumeProject[],
   skills: [
     {
       label: 'Languages',
-      items: ['JavaScript', 'TypeScript', 'PHP', 'Go', 'SQL'],
+      items: ['TypeScript', 'JavaScript', 'PHP', 'Python', 'Go', 'SQL'],
     },
     {
       label: 'Frontend',
       items: [
         'React',
         'Next.js',
+        'Angular',
         'Tailwind CSS',
         'TanStack Query',
-        'Zustand',
         'Redux Toolkit',
+        'Zustand',
       ],
     },
     {
       label: 'Backend',
-      items: ['Node.js', 'NestJS', 'Laravel', 'Express.js', 'REST APIs'],
+      items: ['Node.js', 'NestJS', 'Express.js', 'Laravel', 'Livewire'],
     },
     {
       label: 'Data',
       items: [
         'PostgreSQL',
         'MySQL',
+        'SQLite',
         'MongoDB',
         'Drizzle ORM',
         'Prisma',
-        'pgvector',
       ],
     },
     {
-      label: 'Cloud & DevOps',
+      label: 'Infrastructure',
       items: [
-        'AWS',
         'Docker',
+        'Git',
         'GitHub Actions',
+        'CI/CD',
+        'AWS',
+        'DigitalOcean',
+        'Render',
         'Vercel',
         'Cloudflare',
-        'Render',
-        'DigitalOcean',
-        'Neon Postgres',
       ],
     },
     {
       label: 'AI',
       items: [
         'RAG',
-        'MCP',
         'LangChain.js',
-        'Agentic workflows',
-        'Context engineering',
+        'MCP',
+        'LLM orchestration',
+        'AI integrations',
       ],
     },
   ],
   education: [
     {
       institution: 'NCC Education',
-      program: 'Computer Science: Level 4 and Level 5 Diplomas in Computing',
+      program: 'Level 4 and Level 5 Diplomas in Computing',
       period: '2024 – 2026',
-      details: [
-        'L4DC: Level 4 Diploma in Computing (Completed)',
-        'L5DC: Level 5 Diploma in Computing (Completed)',
-      ],
     },
     {
       institution: 'Dagon University',

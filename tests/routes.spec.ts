@@ -121,7 +121,7 @@ test('about and resume pages render', async ({ page, request }) => {
   await page.goto('/resume');
   await expect(page).toHaveTitle('Resume | Yan Myo Aung');
   await expect(
-    page.getByRole('link', { name: /Download PDF/i })
+    page.getByRole('link', { name: /Download Resume/i })
   ).toHaveAttribute('href', '/resume.pdf');
 
   const pdf = await request.get('/resume.pdf');
