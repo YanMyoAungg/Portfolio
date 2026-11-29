@@ -182,3 +182,23 @@ test('mobile layout has no horizontal overflow', async ({ page }) => {
     expect(overflows, `horizontal overflow on ${route}`).toBe(false);
   }
 });
+
+test('anchored headings clear the sticky header', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.goto('/blog/rag-sourcebook');
+
+  await page.evaluate(() => {
+    location.hash = '#the-problem';
+  });
+
+  const { headingTop, headerBottom } = await page.evaluate(() => {
+    const headingEl = document.querySelector('#the-problem');
+    const headerEl = document.querySelector('header');
+    return {
+      headingTop: headingEl ? headingEl.getBoundingClientRect().top : Number.NaN,
+      headerBottom: headerEl ? headerEl.getBoundingClientRect().bottom : Number.NaN,
+    };
+  });
+
+  expect(headingTop).toBeGreaterThanOrEqual(headerBottom);
+});
