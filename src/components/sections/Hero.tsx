@@ -1,20 +1,6 @@
 import { Compass, Puzzle } from "lucide-react";
 import RetroButton from "@/components/ui/RetroButton";
-import { EmailIcon, GitHubIcon, LinkedInIcon } from "@/components/ui/Icons";
-import { socialLinks } from "@/lib/site";
-
-function SocialIcon({ label }: { label: string }) {
-  switch (label) {
-    case "GitHub":
-      return <GitHubIcon size={18} />;
-    case "LinkedIn":
-      return <LinkedInIcon size={18} />;
-    case "Email":
-      return <EmailIcon size={18} />;
-    default:
-      return null;
-  }
-}
+import SocialLinks from "@/components/ui/SocialLinks";
 
 export default function Hero() {
   return (
@@ -55,27 +41,7 @@ export default function Hero() {
               DOWNLOAD RESUME
             </RetroButton>
 
-            <div className="ml-2 flex items-center gap-2">
-              {socialLinks.map((link) => (
-                <a
-                  key={link.label}
-                  href={link.href}
-                  target={
-                    link.href.startsWith("mailto:") ? undefined : "_blank"
-                  }
-                  rel={
-                    link.href.startsWith("mailto:")
-                      ? undefined
-                      : "noopener noreferrer"
-                  }
-                  className="flex h-11 w-11 items-center justify-center border-2 border-ink bg-white transition-colors hover:bg-cream-dark"
-                  aria-label={link.label}
-                  title={link.label}
-                >
-                  <SocialIcon label={link.label} />
-                </a>
-              ))}
-            </div>
+            <SocialLinks className="ml-2" />
           </div>
         </div>
 
